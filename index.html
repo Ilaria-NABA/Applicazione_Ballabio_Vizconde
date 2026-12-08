@@ -1,0 +1,3628 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Archivio Familiare — Wireframe iPhone 14 Pro</title>
+    <meta
+      name="description"
+      content="Applicazione mobile in formato wireframe bianco e nero ottimizzata per iPhone 14 Pro con navigazione a cinque tab."
+    />
+    <meta property="og:title" content="Archivio Familiare — Wireframe iPhone 14 Pro" />
+    <meta
+      property="og:description"
+      content="Applicazione mobile in formato wireframe bianco e nero ottimizzata per iPhone 14 Pro con navigazione a cinque tab."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      html,
+      body {
+        font-family: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+        background-color: #ffffff;
+        color: #000000;
+        -webkit-tap-highlight-color: transparent;
+        -webkit-text-size-adjust: 100%;
+        touch-action: manipulation;
+        margin: 0;
+        padding: 0;
+      }
+
+      button,
+      a,
+      input,
+      textarea {
+        touch-action: manipulation;
+      }
+
+      .wireframe-canvas {
+        background-color: #ffffff;
+        background-image: radial-gradient(#d4d4d4 1px, transparent 1px);
+        background-size: 16px 16px;
+      }
+
+      .wireframe-scroll::-webkit-scrollbar {
+        width: 4px;
+      }
+
+      .wireframe-scroll::-webkit-scrollbar-track {
+        background: transparent;
+      }
+
+      .wireframe-scroll::-webkit-scrollbar-thumb {
+        background: #d4d4d4;
+      }
+
+      .line-clamp-2 {
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+      }
+
+      .hidden {
+        display: none !important;
+      }
+    </style>
+  </head>
+  <body class="bg-white text-black antialiased selection:bg-black selection:text-white">
+    <div id="app-root" class="h-dvh w-full wireframe-canvas flex items-center justify-center overflow-hidden">
+      <div id="device-scale-wrapper" class="relative shrink-0">
+        <!-- iPhone 14 Pro Exact Logical Canvas: 393 × 852 pt -->
+        <div
+          id="device-frame"
+          class="bg-white border-[1.5px] border-black rounded-[52px] flex flex-col overflow-hidden relative"
+        >
+          <!-- Dynamic Island Wireframe (desktop preview only) -->
+          <div
+            id="dynamic-island-bar"
+            class="h-[50px] shrink-0 bg-white flex items-start justify-center pt-[11px]"
+            aria-hidden="true"
+          >
+            <div class="w-[122px] h-[32px] border-[1.5px] border-black rounded-full bg-white flex items-center justify-end pr-2.5">
+              <span class="w-2.5 h-2.5 border border-black rounded-full"></span>
+            </div>
+          </div>
+
+          <!-- iOS Navigation Bar Header -->
+          <header
+            id="app-header"
+            class="h-[46px] shrink-0 border-b border-black bg-white px-2 flex items-center justify-between"
+          >
+            <div class="w-11 flex items-center justify-start">
+              <button
+                id="btn-back"
+                type="button"
+                aria-label="Torna indietro"
+                class="hidden min-w-[44px] min-h-[44px] flex items-center justify-center text-black hover:bg-neutral-100 active:bg-neutral-200 focus-visible:outline-2 focus-visible:outline-black cursor-pointer"
+              >
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m12 19-7-7 7-7" />
+                  <path d="M19 12H5" />
+                </svg>
+              </button>
+            </div>
+
+            <h1
+              id="header-title"
+              class="text-[16px] font-semibold text-black tracking-tight truncate text-center px-2"
+            >
+              Oggi
+            </h1>
+
+            <div class="w-11" aria-hidden="true"></div>
+          </header>
+
+          <!-- Main Content Area + Toast Overlay -->
+          <div class="relative flex-1 min-h-0 flex flex-col overflow-hidden">
+            <main
+              id="app-main"
+              class="flex-1 min-h-0 bg-white overflow-y-auto overscroll-y-contain wireframe-scroll px-4 py-4"
+            >
+              <!-- ==================== TAB 1: OGGI ==================== -->
+              <section id="screen-oggi_home" class="app-screen w-full pb-6">
+                <div id="oggi-memories-grid" class="grid grid-cols-2 gap-3"></div>
+              </section>
+
+              <section id="screen-oggi_anteprima_1" class="app-screen hidden w-full flex flex-col items-center">
+                <h2 id="oggi-draft-title" class="w-full text-center text-base font-semibold text-black mb-3">
+                  Estate
+                </h2>
+
+                <div
+                  id="oggi-photo-carousel"
+                  class="relative -mx-4 w-[calc(100%+2rem)] h-[196px] flex items-center justify-center overflow-hidden select-none touch-none mb-4"
+                ></div>
+
+                <textarea
+                  id="oggi-draft-caption"
+                  rows="3"
+                  placeholder="Aggiungi didascalia"
+                  aria-label="Aggiungi didascalia"
+                  class="w-full min-h-[88px] rounded-none border border-black bg-white px-3.5 py-2.5 text-sm text-black placeholder:text-neutral-600 focus:outline-none focus:ring-1 focus:ring-black resize-none mb-6"
+                ></textarea>
+
+                <div class="w-full flex flex-col items-center">
+                  <button
+                    id="oggi-btn-confirm"
+                    type="button"
+                    class="w-3/4 min-h-[44px] rounded-none px-4 py-2.5 text-sm font-medium inline-flex items-center justify-center gap-2 transition-colors bg-black text-white border border-black hover:bg-neutral-800 active:bg-neutral-900 focus-visible:outline-2 focus-visible:outline-black cursor-pointer"
+                  >
+                    Conferma e continua
+                  </button>
+                </div>
+              </section>
+
+              <!-- ==================== TAB 2: ALBERO GENEALOGICO ==================== -->
+              <section id="screen-albero_home" class="app-screen hidden w-full h-full flex flex-col gap-3">
+                <div id="albero-top-row" class="shrink-0">
+                  <button
+                    id="btn-albero-promemoria"
+                    type="button"
+                    class="w-full min-h-[56px] rounded-none border border-black bg-white px-4 py-3.5 flex items-center justify-between gap-3 text-left transition-colors hover:bg-neutral-100 active:bg-neutral-200 focus-visible:outline-2 focus-visible:outline-black cursor-pointer"
+                  >
+                    <div class="flex items-center gap-3 min-w-0 flex-1">
+                      <span class="shrink-0 text-black flex items-center">
+                        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <path d="M8 2v4" />
+                          <path d="M16 2v4" />
+                          <rect width="18" height="18" x="3" y="4" rx="2" />
+                          <path d="M3 10h18" />
+                        </svg>
+                      </span>
+                      <span class="text-sm font-normal text-black truncate">Ricorrenze e Compleanni</span>
+                    </div>
+                    <svg class="w-5 h-5 shrink-0 text-black" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="m9 18 6-6-6-6" />
+                    </svg>
+                  </button>
+                </div>
+
+                <div class="flex-1 min-h-0 w-full">
+                  <div
+                    id="family-tree-container"
+                    class="relative w-full h-full rounded-none border border-black bg-white overflow-hidden select-none touch-none"
+                  >
+                    <div id="family-tree-exiting-layer" aria-hidden="true" class="hidden absolute inset-0 pointer-events-none will-change-transform"></div>
+                    <div id="family-tree-active-layer" class="absolute inset-0 pointer-events-none will-change-transform"></div>
+
+                    <button
+                      id="btn-tree-fullscreen"
+                      type="button"
+                      data-tree-control="true"
+                      aria-label="Schermo intero"
+                      class="absolute bottom-2.5 right-2.5 z-20 w-10 h-10 rounded-none border border-black bg-white flex items-center justify-center text-black hover:bg-neutral-100 active:bg-neutral-200 focus-visible:outline-2 focus-visible:outline-black cursor-pointer"
+                    ></button>
+
+                    <!-- Person Detail Overlay -->
+                    <div
+                      id="family-tree-person-modal"
+                      data-tree-control="true"
+                      class="hidden absolute inset-0 z-30 bg-white p-3 overflow-y-auto overflow-x-hidden flex flex-col"
+                    >
+                      <div class="flex justify-end mb-2">
+                        <button
+                          id="btn-close-person-modal"
+                          type="button"
+                          data-tree-control="true"
+                          aria-label="Chiudi scheda"
+                          class="min-w-[40px] min-h-[40px] rounded-none border border-black bg-white flex items-center justify-center text-black hover:bg-neutral-100 cursor-pointer"
+                        >
+                          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M18 6 6 18" />
+                            <path d="m6 6 12 12" />
+                          </svg>
+                        </button>
+                      </div>
+
+                      <div class="w-full min-w-0 flex items-start gap-3.5">
+                        <div class="relative rounded-none border border-black bg-white overflow-hidden select-none w-[112px] h-[156px] shrink-0" aria-label="Segnaposto immagine">
+                          <svg class="absolute inset-0 h-full w-full pointer-events-none" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+                            <line x1="0" y1="0" x2="100" y2="100" stroke="#000000" stroke-width="1" vector-effect="non-scaling-stroke" />
+                            <line x1="100" y1="0" x2="0" y2="100" stroke="#000000" stroke-width="1" vector-effect="non-scaling-stroke" />
+                          </svg>
+                        </div>
+
+                        <div class="flex-1 min-w-0 space-y-2.5 text-xs text-black">
+                          <div class="break-words">
+                            <div class="text-[10px] text-neutral-600">Nome e cognome</div>
+                            <div id="person-modal-fullname" class="text-sm font-semibold text-black leading-snug"></div>
+                          </div>
+                          <div class="break-words">
+                            <div class="text-[10px] text-neutral-600">Grado di parentela</div>
+                            <div id="person-modal-relation" class="leading-snug"></div>
+                          </div>
+                          <div>
+                            <div class="text-[10px] text-neutral-600">Data di nascita</div>
+                            <div id="person-modal-birthdate" class="tabular-nums"></div>
+                          </div>
+                          <div class="break-words">
+                            <div class="text-[10px] text-neutral-600">Informazioni aggiuntive</div>
+                            <div id="person-modal-info" class="leading-snug"></div>
+                          </div>
+                          <div class="space-y-1 min-w-0">
+                            <div class="text-[10px] text-neutral-600">File allegati (file o audio)</div>
+                            <div id="person-modal-attachments" class="space-y-1 min-w-0"></div>
+                          </div>
+                          <button
+                            id="btn-add-person-attachment"
+                            type="button"
+                            data-tree-control="true"
+                            class="w-full min-h-[40px] rounded-none border border-black bg-white px-2.5 py-1.5 flex items-center justify-between gap-2 text-left hover:bg-neutral-100 active:bg-neutral-200 cursor-pointer"
+                          >
+                            <span class="text-xs font-medium text-black">Aggiungi allegato</span>
+                            <svg class="w-4 h-4 shrink-0 text-black" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                              <path d="m21.44 11.05-9.19 9.19a6 6 0 0 1-8.49-8.49l8.57-8.57A4 4 0 1 1 18 8.84l-8.59 8.57a2 2 0 0 1-2.83-2.83l8.49-8.48" />
+                            </svg>
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <button
+                  id="btn-albero-aggiungi-parente"
+                  type="button"
+                  class="w-full min-h-[56px] shrink-0 rounded-none border border-black bg-white px-4 py-3.5 flex items-center justify-between text-left transition-colors hover:bg-neutral-100 active:bg-neutral-200 focus-visible:outline-2 focus-visible:outline-black cursor-pointer"
+                >
+                  <span class="text-sm font-normal text-black">Aggiungi parente</span>
+                  <svg class="w-5 h-5 text-black shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14" />
+                    <path d="M12 5v14" />
+                  </svg>
+                </button>
+              </section>
+
+              <section id="screen-albero_creare" class="app-screen hidden w-full flex flex-col">
+                <div class="w-full space-y-3">
+                  <input
+                    id="albero-input-name"
+                    type="text"
+                    placeholder="Nome e cognome"
+                    aria-label="Nome e cognome"
+                    class="w-full min-h-[52px] rounded-none border border-black bg-white px-3.5 py-3 text-base text-black placeholder:text-neutral-700 focus:outline-none focus:ring-1 focus:ring-black"
+                  />
+
+                  <button
+                    id="albero-btn-photo"
+                    type="button"
+                    aria-label="Carica foto"
+                    class="w-full block text-left focus-visible:outline-2 focus-visible:outline-black cursor-pointer"
+                  >
+                    <div class="relative rounded-none border border-black bg-white overflow-hidden select-none w-full h-44">
+                      <svg class="absolute inset-0 h-full w-full pointer-events-none" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+                        <line x1="0" y1="0" x2="100" y2="100" stroke="#000000" stroke-width="1" vector-effect="non-scaling-stroke" />
+                        <line x1="100" y1="0" x2="0" y2="100" stroke="#000000" stroke-width="1" vector-effect="non-scaling-stroke" />
+                      </svg>
+                      <span
+                        id="albero-photo-badge"
+                        class="hidden relative z-10 inline-block bg-white border border-black px-2 py-0.5 text-[11px] font-normal text-black m-2"
+                      >
+                        Foto caricata
+                      </span>
+                    </div>
+                  </button>
+
+                  <input
+                    id="albero-input-role"
+                    type="text"
+                    placeholder="Grado di parentela"
+                    aria-label="Grado di parentela"
+                    class="w-full min-h-[52px] rounded-none border border-black bg-white px-3.5 py-3 text-base text-black placeholder:text-neutral-700 focus:outline-none focus:ring-1 focus:ring-black"
+                  />
+
+                  <input
+                    id="albero-input-birthyear"
+                    type="text"
+                    placeholder="Anno di nascita"
+                    aria-label="Anno di nascita"
+                    class="w-full min-h-[52px] rounded-none border border-black bg-white px-3.5 py-3 text-base text-black placeholder:text-neutral-700 focus:outline-none focus:ring-1 focus:ring-black"
+                  />
+
+                  <button
+                    id="albero-btn-attachments"
+                    type="button"
+                    aria-pressed="false"
+                    class="w-full min-h-[56px] rounded-none border border-black bg-white px-4 py-3.5 flex items-center justify-between gap-3 text-left transition-colors hover:bg-neutral-100 active:bg-neutral-200 focus-visible:outline-2 focus-visible:outline-black cursor-pointer"
+                  >
+                    <span class="text-sm font-normal text-black">Aggiungi o carica informazioni</span>
+                    <svg class="w-5 h-5 text-black shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="m21.44 11.05-9.19 9.19a6 6 0 0 1-8.49-8.49l8.57-8.57A4 4 0 1 1 18 8.84l-8.59 8.57a2 2 0 0 1-2.83-2.83l8.49-8.48" />
+                    </svg>
+                  </button>
+                </div>
+
+                <div class="w-full flex justify-center mt-8">
+                  <button
+                    id="albero-creare-confirm"
+                    type="button"
+                    class="w-3/4 min-h-[44px] rounded-none px-4 py-2.5 text-sm font-medium inline-flex items-center justify-center gap-2 transition-colors bg-black text-white border border-black hover:bg-neutral-800 active:bg-neutral-900 cursor-pointer"
+                  >
+                    Conferma e continua
+                  </button>
+                </div>
+              </section>
+
+              <section id="screen-albero_promemoria" class="app-screen hidden w-full flex flex-col pt-5">
+                <h2 class="w-full text-center text-2xl font-semibold text-black mb-3">Dicembre</h2>
+
+                <div class="w-full border border-black bg-white p-4 space-y-3">
+                  <div class="grid grid-cols-7 gap-x-2 text-center text-xs font-medium text-black">
+                    <div class="py-1">L</div>
+                    <div class="py-1">M</div>
+                    <div class="py-1">M</div>
+                    <div class="py-1">G</div>
+                    <div class="py-1">V</div>
+                    <div class="py-1">S</div>
+                    <div class="py-1">D</div>
+                  </div>
+                  <div id="albero-calendar-days" class="grid grid-cols-7 gap-x-2 gap-y-4"></div>
+                </div>
+
+                <div id="albero-selected-event-wrap" class="hidden w-full flex justify-center mt-4">
+                  <div
+                    id="albero-selected-event-text"
+                    class="w-3/4 rounded-none border-2 border-black bg-neutral-200 px-4 py-3 text-center text-sm font-semibold text-black"
+                  ></div>
+                </div>
+
+                <div class="w-3/4 mx-auto space-y-3 mt-5">
+                  <button
+                    id="btn-albero-calendario"
+                    type="button"
+                    class="w-full min-h-[56px] rounded-none border border-black bg-white px-4 py-3.5 flex items-center justify-between gap-3 text-left transition-colors hover:bg-neutral-100 active:bg-neutral-200 cursor-pointer"
+                  >
+                    <span class="text-sm font-normal text-black truncate">Vedi tutte le date segnate</span>
+                    <svg class="w-5 h-5 shrink-0 text-black" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="m9 18 6-6-6-6" />
+                    </svg>
+                  </button>
+
+                  <button
+                    id="btn-albero-aggiungi-date"
+                    type="button"
+                    class="w-full min-h-[56px] rounded-none border border-black bg-white px-4 py-3.5 flex items-center justify-between gap-3 text-left transition-colors hover:bg-neutral-100 active:bg-neutral-200 cursor-pointer"
+                  >
+                    <span class="text-sm font-normal text-black truncate">Aggiungi date</span>
+                    <svg class="w-5 h-5 shrink-0 text-black" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M5 12h14" />
+                      <path d="M12 5v14" />
+                    </svg>
+                  </button>
+                </div>
+              </section>
+
+              <section id="screen-albero_aggiungere" class="app-screen hidden min-h-full w-full flex flex-col items-center justify-center gap-10">
+                <div class="w-full flex justify-center">
+                  <input
+                    id="albero-add-event-title"
+                    type="text"
+                    value="Compleanno nonna Maria"
+                    placeholder="Compleanno nonna Maria"
+                    aria-label="Titolo evento o compleanno"
+                    class="w-full bg-transparent border-0 rounded-none px-2 py-1 text-center text-lg font-semibold text-black placeholder:text-neutral-500 focus:outline-none focus:underline focus:underline-offset-4"
+                  />
+                </div>
+
+                <div class="w-full flex items-center justify-center gap-2" role="group" aria-label="Selettore data GG/MM/AA">
+                  <div class="flex flex-col items-center gap-2">
+                    <button id="picker-day-inc" type="button" aria-label="Aumenta giorno" class="w-[70px] h-9 flex items-center justify-center text-xs text-black hover:bg-neutral-100 active:bg-neutral-200 cursor-pointer">▲</button>
+                    <label class="w-[70px] h-14 rounded-none border border-black bg-white flex flex-col items-center justify-center cursor-text focus-within:ring-1 focus-within:ring-black">
+                      <span class="text-[10px] leading-none text-neutral-600 mb-1 select-none">GG</span>
+                      <input id="picker-day-input" type="text" inputmode="numeric" maxlength="2" value="15" aria-label="Giorno" class="w-full bg-transparent border-0 p-0 text-center text-base font-semibold leading-none text-black tabular-nums focus:outline-none" />
+                    </label>
+                    <button id="picker-day-dec" type="button" aria-label="Diminuisci giorno" class="w-[70px] h-9 flex items-center justify-center text-xs text-black hover:bg-neutral-100 active:bg-neutral-200 cursor-pointer">▼</button>
+                  </div>
+
+                  <span class="text-lg font-normal text-black select-none" aria-hidden="true">/</span>
+
+                  <div class="flex flex-col items-center gap-2">
+                    <button id="picker-month-inc" type="button" aria-label="Aumenta mese" class="w-[70px] h-9 flex items-center justify-center text-xs text-black hover:bg-neutral-100 active:bg-neutral-200 cursor-pointer">▲</button>
+                    <label class="w-[70px] h-14 rounded-none border border-black bg-white flex flex-col items-center justify-center cursor-text focus-within:ring-1 focus-within:ring-black">
+                      <span class="text-[10px] leading-none text-neutral-600 mb-1 select-none">MM</span>
+                      <input id="picker-month-input" type="text" inputmode="numeric" maxlength="2" value="12" aria-label="Mese" class="w-full bg-transparent border-0 p-0 text-center text-base font-semibold leading-none text-black tabular-nums focus:outline-none" />
+                    </label>
+                    <button id="picker-month-dec" type="button" aria-label="Diminuisci mese" class="w-[70px] h-9 flex items-center justify-center text-xs text-black hover:bg-neutral-100 active:bg-neutral-200 cursor-pointer">▼</button>
+                  </div>
+
+                  <span class="text-lg font-normal text-black select-none" aria-hidden="true">/</span>
+
+                  <div class="flex flex-col items-center gap-2">
+                    <button id="picker-year-inc" type="button" aria-label="Aumenta anno" class="w-[86px] h-9 flex items-center justify-center text-xs text-black hover:bg-neutral-100 active:bg-neutral-200 cursor-pointer">▲</button>
+                    <label class="w-[86px] h-14 rounded-none border border-black bg-white flex flex-col items-center justify-center cursor-text focus-within:ring-1 focus-within:ring-black">
+                      <span class="text-[10px] leading-none text-neutral-600 mb-1 select-none">AA</span>
+                      <input id="picker-year-input" type="text" inputmode="numeric" maxlength="4" value="2026" aria-label="Anno" class="w-full bg-transparent border-0 p-0 text-center text-base font-semibold leading-none text-black tabular-nums focus:outline-none" />
+                    </label>
+                    <button id="picker-year-dec" type="button" aria-label="Diminuisci anno" class="w-[86px] h-9 flex items-center justify-center text-xs text-black hover:bg-neutral-100 active:bg-neutral-200 cursor-pointer">▼</button>
+                  </div>
+                </div>
+
+                <div class="w-full flex justify-center">
+                  <button
+                    id="albero-btn-save-event"
+                    type="button"
+                    class="w-3/4 min-h-[44px] rounded-none px-4 py-2.5 text-sm font-medium inline-flex items-center justify-center gap-2 transition-colors bg-black text-white border border-black hover:bg-neutral-800 active:bg-neutral-900 cursor-pointer"
+                  >
+                    Conferma e continua
+                  </button>
+                </div>
+              </section>
+
+              <section id="screen-albero_calendario" class="app-screen hidden w-full space-y-6"></section>
+
+              <section id="screen-albero_modificare" class="app-screen hidden w-full flex flex-col">
+                <h2 class="w-full text-left text-base font-semibold text-black mb-3">Modifica ricorrenza</h2>
+                <div class="w-full space-y-3">
+                  <input
+                    id="albero-edit-title"
+                    type="text"
+                    placeholder="Nome evento o persona"
+                    aria-label="Nome evento o persona"
+                    class="w-full min-h-[52px] rounded-none border border-black bg-white px-3.5 py-3 text-base text-black placeholder:text-neutral-700 focus:outline-none focus:ring-1 focus:ring-black"
+                  />
+                  <input
+                    id="albero-edit-date"
+                    type="date"
+                    aria-label="Data ricorrenza"
+                    class="w-full min-h-[52px] rounded-none border border-black bg-white px-3.5 py-3 text-base text-black placeholder:text-neutral-700 focus:outline-none focus:ring-1 focus:ring-black"
+                  />
+                </div>
+                <div class="w-full flex justify-center mt-8">
+                  <button
+                    id="albero-btn-save-edit"
+                    type="button"
+                    class="w-3/4 min-h-[44px] rounded-none px-4 py-2.5 text-sm font-medium inline-flex items-center justify-center gap-2 transition-colors bg-black text-white border border-black hover:bg-neutral-800 active:bg-neutral-900 cursor-pointer"
+                  >
+                    Conferma e continua
+                  </button>
+                </div>
+              </section>
+
+              <!-- ==================== TAB 3: ARCHIVIO ==================== -->
+              <section id="screen-archivio_home" class="app-screen hidden h-full w-full flex items-center justify-center">
+                <div
+                  id="archivio-wheel"
+                  role="listbox"
+                  aria-label="Seleziona sezione archivio"
+                  class="relative w-full h-[340px] flex items-center justify-center overflow-hidden select-none touch-none"
+                  style="perspective: 700px"
+                >
+                  <div
+                    aria-hidden="true"
+                    class="pointer-events-none absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-3/4 h-[62px] border-y border-black"
+                  ></div>
+                  <div id="archivio-wheel-items" class="absolute inset-0"></div>
+                </div>
+              </section>
+
+              <section id="screen-archivio_vecchie_foto" class="app-screen hidden w-full flex flex-col">
+                <div
+                  id="ricordi-month-wheel"
+                  role="listbox"
+                  aria-label="Seleziona mese dei ricordi"
+                  class="relative -mt-2 w-full h-[150px] flex items-center justify-center overflow-hidden select-none touch-none"
+                  style="perspective: 700px"
+                >
+                  <div
+                    aria-hidden="true"
+                    class="pointer-events-none absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-3/4 h-[40px] border-y border-black"
+                  ></div>
+                  <div id="ricordi-month-items" class="absolute inset-0"></div>
+                </div>
+
+                <div
+                  id="ricordi-photo-grid"
+                  class="-mx-4 w-[calc(100%+2rem)] mt-1 grid grid-cols-9 gap-[2px]"
+                ></div>
+              </section>
+
+              <section id="screen-archivio_ricordo_dettaglio" class="app-screen hidden w-full flex flex-col items-center">
+                <h2 id="ricordo-detail-date" class="w-full text-center text-base font-semibold text-black mb-4">
+                  15 novembre 2016
+                </h2>
+
+                <div
+                  id="ricordo-detail-carousel"
+                  class="relative -mx-4 w-[calc(100%+2rem)] h-[240px] flex items-center justify-center overflow-hidden select-none touch-none mb-6"
+                ></div>
+
+                <div class="w-full space-y-3">
+                  <button
+                    id="ricordo-btn-soundtrack"
+                    type="button"
+                    class="w-full min-h-[64px] rounded-none border border-black bg-white px-4 py-3 flex items-center justify-between gap-3 text-left transition-colors hover:bg-neutral-100 active:bg-neutral-200 focus-visible:outline-2 focus-visible:outline-black cursor-pointer"
+                  >
+                    <div class="flex items-center gap-3 min-w-0">
+                      <svg class="w-5 h-5 text-black shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M9 18V5l12-2v13" />
+                        <circle cx="6" cy="18" r="3" />
+                        <circle cx="18" cy="16" r="3" />
+                      </svg>
+                      <div class="flex flex-col min-w-0">
+                        <span id="ricordo-soundtrack-year" class="text-[11px] leading-tight text-neutral-600">Colonna sonora 2016</span>
+                        <span class="text-sm font-normal text-black leading-snug">Scegli la colonna sonora</span>
+                      </div>
+                    </div>
+                    <svg class="w-5 h-5 text-black shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="m9 18 6-6-6-6" />
+                    </svg>
+                  </button>
+
+                  <button
+                    id="ricordo-btn-comments"
+                    type="button"
+                    class="w-full min-h-[64px] rounded-none border border-black bg-white px-4 py-3 flex items-center justify-between gap-3 text-left transition-colors hover:bg-neutral-100 active:bg-neutral-200 focus-visible:outline-2 focus-visible:outline-black cursor-pointer"
+                  >
+                    <div class="flex items-center gap-3 min-w-0">
+                      <svg class="w-5 h-5 text-black shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                      </svg>
+                      <span id="ricordo-comments-label" class="text-sm font-normal text-black leading-snug">Vedi tutti i commenti del 2016</span>
+                    </div>
+                    <svg class="w-5 h-5 text-black shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="m9 18 6-6-6-6" />
+                    </svg>
+                  </button>
+                </div>
+              </section>
+
+              <section id="screen-archivio_capsula" class="app-screen hidden w-full pb-6">
+                <div id="capsula-cards-grid" class="grid grid-cols-2 gap-3"></div>
+              </section>
+
+              <section id="screen-archivio_capsula_scrivi" class="app-screen hidden w-full flex flex-col">
+                <h2 class="w-full text-left text-base font-semibold text-black leading-snug">
+                  Una scommessa con me stessa
+                </h2>
+                <p class="w-full text-left text-xs font-normal text-neutral-600 mt-0.5">
+                  Registrato a ottobre 2026
+                </p>
+
+                <p class="w-full text-left text-sm font-medium text-black mt-5 mb-3">
+                  Imposta data di apertura
+                </p>
+
+                <div class="w-full flex items-center justify-center gap-2 mb-7">
+                  <div class="flex flex-col items-center">
+                    <button id="cap-day-inc" type="button" aria-label="Aumenta Giorno" class="min-w-[44px] min-h-[36px] flex items-center justify-center text-black hover:bg-neutral-100 active:bg-neutral-200 cursor-pointer">
+                      <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6" /></svg>
+                    </button>
+                    <div id="cap-day-display" class="w-14 h-11 rounded-none border border-black bg-white flex items-center justify-center text-sm font-medium text-black select-none">gg</div>
+                    <button id="cap-day-dec" type="button" aria-label="Diminuisci Giorno" class="min-w-[44px] min-h-[36px] flex items-center justify-center text-black hover:bg-neutral-100 active:bg-neutral-200 cursor-pointer">
+                      <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+                    </button>
+                  </div>
+
+                  <span aria-hidden="true" class="text-xl font-normal text-black px-0.5 select-none">/</span>
+
+                  <div class="flex flex-col items-center">
+                    <button id="cap-month-inc" type="button" aria-label="Aumenta Mese" class="min-w-[44px] min-h-[36px] flex items-center justify-center text-black hover:bg-neutral-100 active:bg-neutral-200 cursor-pointer">
+                      <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6" /></svg>
+                    </button>
+                    <div id="cap-month-display" class="w-14 h-11 rounded-none border border-black bg-white flex items-center justify-center text-sm font-medium text-black select-none">mm</div>
+                    <button id="cap-month-dec" type="button" aria-label="Diminuisci Mese" class="min-w-[44px] min-h-[36px] flex items-center justify-center text-black hover:bg-neutral-100 active:bg-neutral-200 cursor-pointer">
+                      <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+                    </button>
+                  </div>
+
+                  <span aria-hidden="true" class="text-xl font-normal text-black px-0.5 select-none">/</span>
+
+                  <div class="flex flex-col items-center">
+                    <button id="cap-year-inc" type="button" aria-label="Aumenta Anno" class="min-w-[44px] min-h-[36px] flex items-center justify-center text-black hover:bg-neutral-100 active:bg-neutral-200 cursor-pointer">
+                      <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6" /></svg>
+                    </button>
+                    <div id="cap-year-display" class="w-14 h-11 rounded-none border border-black bg-white flex items-center justify-center text-sm font-medium text-black select-none">aa</div>
+                    <button id="cap-year-dec" type="button" aria-label="Diminuisci Anno" class="min-w-[44px] min-h-[36px] flex items-center justify-center text-black hover:bg-neutral-100 active:bg-neutral-200 cursor-pointer">
+                      <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+                    </button>
+                  </div>
+                </div>
+
+                <p class="w-full text-center text-sm font-medium text-black mb-4">
+                  Scrivi il messaggio o registrarlo
+                </p>
+
+                <div
+                  id="capsula-mode-selector"
+                  role="radiogroup"
+                  aria-label="Modalità messaggio"
+                  class="relative w-full h-[84px] flex items-center justify-center overflow-hidden select-none touch-none mb-7"
+                >
+                  <button
+                    id="capsula-btn-text"
+                    type="button"
+                    role="radio"
+                    aria-checked="false"
+                    aria-label="Scrivi messaggio di testo"
+                    class="absolute rounded-full flex items-center justify-center cursor-pointer focus-visible:outline-2 focus-visible:outline-black w-11 h-11 bg-white text-black border border-black hover:bg-neutral-100"
+                  >
+                    <span id="capsula-btn-text-glyph" class="italic font-serif leading-none text-lg">I</span>
+                  </button>
+
+                  <button
+                    id="capsula-btn-voice"
+                    type="button"
+                    role="radio"
+                    aria-checked="true"
+                    aria-label="Registra messaggio vocale"
+                    class="absolute rounded-full flex items-center justify-center cursor-pointer focus-visible:outline-2 focus-visible:outline-black w-16 h-16 bg-black text-white border border-black"
+                  >
+                    <svg id="capsula-btn-voice-icon" class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z" />
+                      <path d="M19 10v2a7 7 0 0 1-14 0v-2" />
+                      <line x1="12" x2="12" y1="19" y2="22" />
+                    </svg>
+                  </button>
+                </div>
+
+                <div class="w-full flex justify-center">
+                  <button
+                    id="capsula-btn-confirm"
+                    type="button"
+                    class="w-3/4 min-h-[44px] rounded-none px-4 py-2.5 text-sm font-medium inline-flex items-center justify-center gap-2 transition-colors bg-black text-white border border-black hover:bg-neutral-800 active:bg-neutral-900 cursor-pointer"
+                  >
+                    Conferma e attiva
+                  </button>
+                </div>
+              </section>
+
+              <section id="screen-archivio_ricettario" class="app-screen hidden w-full pb-6">
+                <div id="ricettario-grid" class="grid grid-cols-2 gap-3"></div>
+              </section>
+
+              <!-- ==================== TAB 4: INTERATTIVITÀ ==================== -->
+              <section id="screen-interattivita_home" class="app-screen hidden h-full w-full flex items-center justify-center">
+                <div
+                  id="interattivita-wheel"
+                  role="listbox"
+                  aria-label="Seleziona attività"
+                  class="relative w-full h-[340px] flex items-center justify-center overflow-hidden select-none touch-none"
+                  style="perspective: 700px"
+                >
+                  <div
+                    aria-hidden="true"
+                    class="pointer-events-none absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-3/4 h-[62px] border-y border-black"
+                  ></div>
+                  <div id="interattivita-wheel-items" class="absolute inset-0"></div>
+                </div>
+              </section>
+
+              <section id="screen-interattivita_quiz_svolgere" class="app-screen hidden min-h-full w-full flex flex-col items-center justify-center gap-6 overflow-hidden">
+                <p id="quiz-remaining-label" class="text-sm font-medium text-black tabular-nums">5 rimaste</p>
+                <div id="quiz-stack-container" class="relative w-[86%] flex items-center justify-center pb-6"></div>
+              </section>
+
+              <section id="screen-interattivita_vocabolario" class="app-screen hidden w-full pb-2">
+                <div id="vocab-grid" class="grid grid-cols-2 gap-3"></div>
+              </section>
+
+              <section id="screen-interattivita_interviste" class="app-screen hidden min-h-full w-full flex flex-col items-center justify-center pb-4">
+                <div
+                  id="interviews-carousel"
+                  class="relative -mx-4 w-[calc(100%+2rem)] h-[272px] flex items-center justify-center overflow-hidden select-none touch-none"
+                ></div>
+
+                <button
+                  id="btn-avvia-intervista"
+                  type="button"
+                  class="mt-14 shrink-0 w-[260px] min-h-[56px] rounded-none border border-black bg-white px-4 py-3.5 flex items-center justify-between text-black hover:bg-neutral-100 active:bg-neutral-200 focus-visible:outline-2 focus-visible:outline-black cursor-pointer"
+                >
+                  <svg class="w-5 h-5 text-black shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z" />
+                    <path d="M19 10v2a7 7 0 0 1-14 0v-2" />
+                    <line x1="12" x2="12" y1="19" y2="22" />
+                  </svg>
+                  <span class="text-sm font-medium text-black">Avvia intervista</span>
+                  <svg class="w-5 h-5 text-black shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14" />
+                    <path d="M12 5v14" />
+                  </svg>
+                </button>
+              </section>
+
+              <!-- ==================== TAB 5: PROFILO ==================== -->
+              <section id="screen-profilo_home" class="app-screen hidden w-full flex flex-col items-center pb-6">
+                <input
+                  id="profilo-photo-input"
+                  type="file"
+                  accept="image/*"
+                  class="hidden"
+                  aria-label="Cambia foto profilo"
+                />
+
+                <button
+                  id="profilo-photo-btn"
+                  type="button"
+                  aria-label="Cambia foto profilo"
+                  class="w-28 h-28 rounded-none border border-black bg-white p-0 overflow-hidden transition-colors hover:bg-neutral-100 active:bg-neutral-200 focus-visible:outline-2 focus-visible:outline-black cursor-pointer"
+                >
+                  <div id="profilo-photo-placeholder" class="relative w-full h-full bg-white overflow-hidden select-none">
+                    <svg class="absolute inset-0 h-full w-full pointer-events-none" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+                      <line x1="0" y1="0" x2="100" y2="100" stroke="#000000" stroke-width="1" vector-effect="non-scaling-stroke" />
+                      <line x1="100" y1="0" x2="0" y2="100" stroke="#000000" stroke-width="1" vector-effect="non-scaling-stroke" />
+                    </svg>
+                  </div>
+                  <img id="profilo-photo-img" src="" alt="Foto profilo" class="hidden w-full h-full object-cover grayscale" />
+                </button>
+
+                <p class="w-full text-center text-base font-semibold text-black mt-3 mb-5">Nome Utente</p>
+
+                <div class="w-full grid grid-cols-2 gap-3">
+                  <button
+                    id="profilo-btn-dati"
+                    type="button"
+                    class="relative w-full h-[158px] rounded-[20px] border border-black bg-white px-3 pt-4 pb-3.5 flex flex-col items-center justify-between text-center transition-colors hover:bg-neutral-100 active:bg-neutral-200 cursor-pointer"
+                  >
+                    <svg class="absolute top-3 right-3 w-4 h-4 text-black shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
+                    <div class="flex-1 flex items-center justify-center pt-2">
+                      <svg class="w-12 h-12 text-black" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+                        <circle cx="12" cy="7" r="4" />
+                      </svg>
+                    </div>
+                    <span class="text-xs font-medium text-black leading-tight shrink-0">Dati Personali</span>
+                  </button>
+
+                  <button
+                    id="profilo-btn-interattivita"
+                    type="button"
+                    class="relative w-full h-[158px] rounded-[20px] border border-black bg-white px-3 pt-4 pb-3.5 flex flex-col items-center justify-between text-center transition-colors hover:bg-neutral-100 active:bg-neutral-200 cursor-pointer"
+                  >
+                    <svg class="absolute top-3 right-3 w-4 h-4 text-black shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
+                    <div class="flex-1 flex items-center justify-center pt-2">
+                      <svg class="w-12 h-12 text-black" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M14 4.1 12 6" />
+                        <path d="m5.1 8-2.9-.8" />
+                        <path d="m6 12-1.9 2" />
+                        <path d="M7.2 2.2 8 5.1" />
+                        <path d="M9.037 9.69a.498.498 0 0 1 .653-.653l11 4.5a.5.5 0 0 1-.074.949l-4.349 1.041a1 1 0 0 0-.74.739l-1.04 4.35a.5.5 0 0 1-.95.074z" />
+                      </svg>
+                    </div>
+                    <span class="text-xs font-medium text-black leading-tight shrink-0">Dati Interattività</span>
+                  </button>
+
+                  <button
+                    id="profilo-btn-backup"
+                    type="button"
+                    class="relative w-full h-[158px] rounded-[20px] border border-black bg-white px-3 pt-4 pb-3.5 flex flex-col items-center justify-between text-center transition-colors hover:bg-neutral-100 active:bg-neutral-200 cursor-pointer"
+                  >
+                    <svg class="absolute top-3 right-3 w-4 h-4 text-black shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
+                    <div class="flex-1 flex items-center justify-center pt-2">
+                      <svg class="w-12 h-12 text-black" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M12 13v8" />
+                        <path d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242" />
+                        <path d="m8 17 4-4 4 4" />
+                      </svg>
+                    </div>
+                    <span class="text-xs font-medium text-black leading-tight shrink-0">Backup</span>
+                  </button>
+                </div>
+              </section>
+
+              <section id="screen-profilo_traguardi" class="app-screen hidden w-full flex flex-col">
+                <div
+                  id="streak-days-strip"
+                  role="region"
+                  aria-label="Giorni della streak"
+                  class="relative -mx-4 w-[calc(100%+2rem)] h-[78px] overflow-hidden select-none touch-none mb-4"
+                ></div>
+
+                <div id="traguardi-grid" class="w-full grid grid-cols-2 gap-3 pb-2"></div>
+              </section>
+            </main>
+
+            <!-- Unified Bottom Slide-Up Toast (slides cleanly above bottom navigation bar) -->
+            <div
+              id="global-bottom-toast"
+              role="status"
+              aria-live="polite"
+              style="transform: translate3d(0, 100%, 0); transition: transform 320ms cubic-bezier(0.22, 1, 0.36, 1);"
+              class="hidden absolute inset-x-0 bottom-0 z-50 w-full rounded-t-[20px] border-t border-x border-black bg-white px-5 py-6 text-center pointer-events-none"
+            >
+              <p id="global-bottom-toast-msg" class="text-sm font-normal text-black"></p>
+            </div>
+          </div>
+
+          <!-- iPhone 14 Pro Bottom Tab Bar -->
+          <nav
+            id="app-bottom-nav"
+            aria-label="Navigazione principale"
+            class="shrink-0 border-t border-black bg-white"
+          >
+            <div id="bottom-nav-items" class="grid grid-cols-5 items-stretch"></div>
+
+            <!-- Home Indicator Safe Zone (desktop preview only) -->
+            <div
+              id="home-indicator-bar"
+              class="h-[24px] flex items-center justify-center bg-white"
+              aria-hidden="true"
+            >
+              <div class="w-[134px] h-[4px] bg-black rounded-full"></div>
+            </div>
+          </nav>
+
+          <!-- Unified Centered Confirmation Modal Popup -->
+          <div
+            id="global-confirmation-popup"
+            role="dialog"
+            aria-modal="true"
+            class="hidden fixed inset-0 z-50 bg-black/30 flex items-center justify-center p-6"
+          >
+            <div class="w-[82%] max-w-[290px] rounded-none border border-black bg-white px-6 py-8 flex flex-col items-center text-center">
+              <div class="w-16 h-16 rounded-full border border-black bg-white flex items-center justify-center mb-4">
+                <svg class="w-8 h-8 text-black" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 6 9 17l-5-5" />
+                </svg>
+              </div>
+              <p id="global-confirmation-msg" class="text-base font-semibold text-black"></p>
+            </div>
+          </div>
+
+          <!-- Capsule Text Message Modal -->
+          <div
+            id="capsula-text-modal"
+            role="dialog"
+            aria-modal="true"
+            aria-label="Scrivi messaggio per il futuro"
+            class="hidden fixed inset-0 z-50 bg-black/30 flex items-center justify-center p-5"
+          >
+            <div
+              id="capsula-text-modal-card"
+              class="w-full max-w-[320px] rounded-none border border-black bg-white p-4 space-y-3"
+            >
+              <p class="text-sm font-semibold text-black">Scrivi messaggio</p>
+              <textarea
+                id="capsula-text-input"
+                rows="3"
+                placeholder="Scrivi il tuo messaggio..."
+                aria-label="Scrivi il tuo messaggio"
+                class="w-full min-h-[72px] rounded-none border border-black bg-white px-3.5 py-3 text-base text-black placeholder:text-neutral-700 focus:outline-none focus:ring-1 focus:ring-black resize-none"
+              ></textarea>
+              <button
+                id="capsula-text-save"
+                type="button"
+                class="w-full min-h-[44px] rounded-none px-4 py-2.5 text-sm font-medium inline-flex items-center justify-center gap-2 transition-colors bg-black text-white border border-black hover:bg-neutral-800 active:bg-neutral-900 cursor-pointer"
+              >
+                Salva
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      (function () {
+        'use strict';
+
+        // ============================================================
+        // CONSTANTS & NAVIGATION CONFIG
+        // ============================================================
+        var IPHONE_W = 393;
+        var IPHONE_H = 852;
+
+        var INITIAL_STACKS = {
+          oggi: ['oggi_home'],
+          albero: ['albero_home'],
+          archivio: ['archivio_home'],
+          interattivita: ['interattivita_home'],
+          profilo: ['profilo_home'],
+        };
+
+        var SCREEN_TITLES = {
+          oggi_home: 'Oggi',
+          oggi_anteprima_1: 'Oggi',
+          albero_home: 'Albero genealogico',
+          albero_creare: 'Aggiungi parente',
+          albero_promemoria: 'Ricorrenze e compleanni',
+          albero_aggiungere: 'Aggiungi date',
+          albero_calendario: 'Date segnate',
+          albero_modificare: 'Modificare',
+          archivio_home: 'Archivio',
+          archivio_vecchie_foto: 'Ricordi',
+          archivio_ricordo_dettaglio: 'Ricordi',
+          archivio_capsula: 'Capsula del Tempo',
+          archivio_capsula_scrivi: 'Messaggio per Futuro',
+          archivio_ricettario: 'Ricettario',
+          interattivita_home: 'Interattività',
+          interattivita_quiz_svolgere: 'Quiz',
+          interattivita_vocabolario: 'Vocabolario',
+          interattivita_interviste: 'Interviste',
+          profilo_home: 'Profilo',
+          profilo_traguardi: 'Traguardi e Streak',
+        };
+
+        var TAB_ITEMS = [
+          {
+            id: 'oggi',
+            label: 'Oggi',
+            svgPath:
+              '<path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="M8 14h.01"/><path d="M12 14h.01"/><path d="M16 14h.01"/><path d="M8 18h.01"/><path d="M12 18h.01"/><path d="M16 18h.01"/>',
+          },
+          {
+            id: 'albero',
+            label: 'Albero genealogico',
+            svgPath:
+              '<circle cx="12" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><circle cx="18" cy="6" r="3"/><path d="M18 9v2c0 .6-.4 1-1 1H7c-.6 0-1-.4-1-1V9"/><path d="M12 12v3"/>',
+          },
+          {
+            id: 'archivio',
+            label: 'Archivio',
+            svgPath:
+              '<rect width="20" height="5" x="2" y="3" rx="1"/><path d="M4 8v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8"/><path d="M10 12h4"/>',
+          },
+          {
+            id: 'interattivita',
+            label: 'Interattività',
+            svgPath:
+              '<path d="M15.39 4.39a1 1 0 0 0 1.68-.474 2.5 2.5 0 1 1 3.014 3.015 1 1 0 0 0-.474 1.68l1.683 1.682a2.414 2.414 0 0 1 0 3.414L19.61 15.39a1 1 0 0 1-1.68-.474 2.5 2.5 0 1 0-3.014 3.015 1 1 0 0 1 .474 1.68l-1.683 1.682a2.414 2.414 0 0 1-3.414 0L8.61 19.61a1 1 0 0 0-1.68.474 2.5 2.5 0 1 1-3.014-3.015 1 1 0 0 0 .474-1.68l-1.683-1.682a2.414 2.414 0 0 1 0-3.414L4.39 8.61a1 1 0 0 1 1.68.474 2.5 2.5 0 1 0 3.014-3.015 1 1 0 0 1-.474-1.68l1.683-1.682a2.414 2.414 0 0 1 3.414 0z"/>',
+          },
+          {
+            id: 'profilo',
+            label: 'Profilo',
+            svgPath: '<path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>',
+          },
+        ];
+
+        var appState = {
+          activeTab: 'oggi',
+          stacks: {
+            oggi: ['oggi_home'],
+            albero: ['albero_home'],
+            archivio: ['archivio_home'],
+            interattivita: ['interattivita_home'],
+            profilo: ['profilo_home'],
+          },
+          isTreeFullscreen: false,
+        };
+
+        function getCurrentScreen() {
+          var stack = appState.stacks[appState.activeTab];
+          return stack[stack.length - 1];
+        }
+
+        function xPlaceholderSvg() {
+          return (
+            '<svg class="absolute inset-0 h-full w-full pointer-events-none" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">' +
+            '<line x1="0" y1="0" x2="100" y2="100" stroke="#000000" stroke-width="1" vector-effect="non-scaling-stroke" />' +
+            '<line x1="100" y1="0" x2="0" y2="100" stroke="#000000" stroke-width="1" vector-effect="non-scaling-stroke" />' +
+            '</svg>'
+          );
+        }
+
+        function escapeHtml(str) {
+          return String(str)
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;');
+        }
+
+        // ============================================================
+        // VIEWPORT / RESPONSIVE IPHONE 14 PRO FRAME
+        // ============================================================
+        function updateViewportLayout() {
+          var vw = window.innerWidth;
+          var vh = window.innerHeight;
+          var isMobile = vw < 500;
+          var root = document.getElementById('app-root');
+          var scaleWrapper = document.getElementById('device-scale-wrapper');
+          var frame = document.getElementById('device-frame');
+          var dynamicIsland = document.getElementById('dynamic-island-bar');
+          var homeIndicator = document.getElementById('home-indicator-bar');
+          var bottomNav = document.getElementById('app-bottom-nav');
+
+          if (isMobile) {
+            root.className = 'h-dvh w-full bg-white flex flex-col overflow-hidden';
+            scaleWrapper.className = 'flex-1 flex flex-col overflow-hidden';
+            scaleWrapper.style.width = '';
+            scaleWrapper.style.height = '';
+            frame.className = 'w-full h-full bg-white flex flex-col overflow-hidden pt-[env(safe-area-inset-top)]';
+            frame.style.width = '';
+            frame.style.height = '';
+            frame.style.transform = '';
+            frame.style.transformOrigin = '';
+            dynamicIsland.classList.add('hidden');
+            homeIndicator.classList.add('hidden');
+            bottomNav.classList.add('pb-[env(safe-area-inset-bottom)]');
+          } else {
+            var scale = Math.min(1, (vw - 32) / IPHONE_W, (vh - 32) / IPHONE_H);
+            root.className = 'h-dvh w-full wireframe-canvas flex items-center justify-center overflow-hidden';
+            scaleWrapper.className = 'relative shrink-0';
+            scaleWrapper.style.width = IPHONE_W * scale + 'px';
+            scaleWrapper.style.height = IPHONE_H * scale + 'px';
+            frame.className = 'bg-white border-[1.5px] border-black rounded-[52px] flex flex-col overflow-hidden relative';
+            frame.style.width = IPHONE_W + 'px';
+            frame.style.height = IPHONE_H + 'px';
+            frame.style.transform = 'scale(' + scale + ')';
+            frame.style.transformOrigin = 'top left';
+            dynamicIsland.classList.remove('hidden');
+            homeIndicator.classList.remove('hidden');
+            bottomNav.classList.remove('pb-[env(safe-area-inset-bottom)]');
+          }
+        }
+        window.addEventListener('resize', updateViewportLayout);
+        updateViewportLayout();
+
+        // ============================================================
+        // UNIFIED BOTTOM TOAST & CENTERED CONFIRMATION POPUP
+        // ============================================================
+        var toastEl = document.getElementById('global-bottom-toast');
+        var toastMsgEl = document.getElementById('global-bottom-toast-msg');
+        var toastHideTimer = null;
+        var toastUnmountTimer = null;
+
+        function hideToast() {
+          if (toastHideTimer) clearTimeout(toastHideTimer);
+          if (toastUnmountTimer) clearTimeout(toastUnmountTimer);
+          toastHideTimer = null;
+          toastUnmountTimer = null;
+          toastEl.style.transform = 'translate3d(0, 100%, 0)';
+          toastEl.classList.add('hidden');
+        }
+
+        function showToast(msg) {
+          if (toastHideTimer) clearTimeout(toastHideTimer);
+          if (toastUnmountTimer) clearTimeout(toastUnmountTimer);
+          toastMsgEl.textContent = msg;
+          toastEl.style.transform = 'translate3d(0, 100%, 0)';
+          toastEl.classList.remove('hidden');
+          requestAnimationFrame(function () {
+            requestAnimationFrame(function () {
+              toastEl.style.transform = 'translate3d(0, 0, 0)';
+            });
+          });
+          toastHideTimer = setTimeout(function () {
+            toastEl.style.transform = 'translate3d(0, 100%, 0)';
+          }, 2200);
+          toastUnmountTimer = setTimeout(function () {
+            toastEl.classList.add('hidden');
+          }, 2560);
+        }
+
+        var confirmPopupEl = document.getElementById('global-confirmation-popup');
+        var confirmMsgEl = document.getElementById('global-confirmation-msg');
+        var confirmTimer = null;
+
+        function showConfirmationPopup(message, onComplete) {
+          if (confirmTimer) clearTimeout(confirmTimer);
+          confirmMsgEl.textContent = message;
+          confirmPopupEl.setAttribute('aria-label', message);
+          confirmPopupEl.classList.remove('hidden');
+          confirmTimer = setTimeout(function () {
+            confirmPopupEl.classList.add('hidden');
+            confirmTimer = null;
+            if (typeof onComplete === 'function') onComplete();
+          }, 2400);
+        }
+
+        // ============================================================
+        // NAVIGATION HELPERS (SHOW / HIDE SCREENS BY ID)
+        // ============================================================
+        var nav = {
+          push: function (screenId) {
+            appState.isTreeFullscreen = false;
+            appState.stacks[appState.activeTab].push(screenId);
+            renderApp();
+          },
+          pop: function () {
+            appState.isTreeFullscreen = false;
+            var stack = appState.stacks[appState.activeTab];
+            if (stack.length > 1) {
+              stack.pop();
+              renderApp();
+            }
+          },
+          popTo: function (targetScreen) {
+            appState.isTreeFullscreen = false;
+            var stack = appState.stacks[appState.activeTab];
+            var idx = stack.lastIndexOf(targetScreen);
+            if (idx !== -1) {
+              appState.stacks[appState.activeTab] = stack.slice(0, idx + 1);
+            } else {
+              var root = INITIAL_STACKS[appState.activeTab][0];
+              appState.stacks[appState.activeTab] =
+                root === targetScreen ? [root] : [root, targetScreen];
+            }
+            renderApp();
+          },
+          resetToRoot: function () {
+            appState.isTreeFullscreen = false;
+            appState.stacks[appState.activeTab] = [INITIAL_STACKS[appState.activeTab][0]];
+            renderApp();
+          },
+        };
+
+        document.getElementById('btn-back').addEventListener('click', nav.pop);
+
+        function renderBottomTabs() {
+          var container = document.getElementById('bottom-nav-items');
+          var html = '';
+          for (var i = 0; i < TAB_ITEMS.length; i++) {
+            var tab = TAB_ITEMS[i];
+            var isActive = appState.activeTab === tab.id;
+            html +=
+              '<button type="button" data-tab-id="' +
+              tab.id +
+              '" ' +
+              (isActive ? 'aria-current="page"' : '') +
+              ' class="relative min-h-[54px] px-0.5 pt-2 pb-1.5 flex flex-col items-center justify-start gap-1 transition-colors focus-visible:outline-2 focus-visible:outline-black cursor-pointer ' +
+              (isActive
+                ? 'text-black bg-white'
+                : 'text-neutral-500 hover:text-black hover:bg-neutral-50') +
+              '">' +
+              (isActive
+                ? '<span class="absolute top-0 left-2 right-2 h-[2px] bg-black" aria-hidden="true"></span>'
+                : '') +
+              '<div class="h-[20px] flex items-center justify-center shrink-0">' +
+              '<svg class="w-[19px] h-[19px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="' +
+              (isActive ? '2' : '1.35') +
+              '" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+              tab.svgPath +
+              '</svg></div>' +
+              '<div class="min-h-[22px] flex items-start justify-center">' +
+              '<span class="text-[10px] leading-[1.1] text-center break-words ' +
+              (isActive ? 'font-semibold text-black' : 'font-normal text-neutral-600') +
+              '">' +
+              escapeHtml(tab.label) +
+              '</span></div></button>';
+          }
+          container.innerHTML = html;
+
+          var buttons = container.querySelectorAll('button[data-tab-id]');
+          for (var j = 0; j < buttons.length; j++) {
+            buttons[j].addEventListener('click', function () {
+              var tabId = this.getAttribute('data-tab-id');
+              appState.isTreeFullscreen = false;
+              if (tabId === appState.activeTab) {
+                appState.stacks[tabId] = [INITIAL_STACKS[tabId][0]];
+              } else {
+                appState.activeTab = tabId;
+              }
+              renderApp();
+            });
+          }
+        }
+
+        function renderApp() {
+          hideToast();
+          var currentScreen = getCurrentScreen();
+          var stack = appState.stacks[appState.activeTab];
+          var canGoBack = stack.length > 1;
+          var showTreeFullscreen =
+            appState.isTreeFullscreen &&
+            appState.activeTab === 'albero' &&
+            currentScreen === 'albero_home';
+
+          var header = document.getElementById('app-header');
+          var bottomNav = document.getElementById('app-bottom-nav');
+          var main = document.getElementById('app-main');
+          var backBtn = document.getElementById('btn-back');
+          var titleEl = document.getElementById('header-title');
+
+          header.classList.toggle('hidden', showTreeFullscreen);
+          bottomNav.classList.toggle('hidden', showTreeFullscreen);
+          backBtn.classList.toggle('hidden', !canGoBack);
+          titleEl.textContent = SCREEN_TITLES[currentScreen] || '';
+
+          if (showTreeFullscreen) {
+            main.className = 'flex-1 min-h-0 bg-white overflow-hidden p-0';
+          } else {
+            main.className =
+              'flex-1 min-h-0 bg-white overflow-y-auto overscroll-y-contain wireframe-scroll px-4 py-4';
+          }
+
+          var allScreens = document.querySelectorAll('.app-screen');
+          for (var i = 0; i < allScreens.length; i++) {
+            var el = allScreens[i];
+            el.classList.toggle('hidden', el.id !== 'screen-' + currentScreen);
+          }
+
+          renderBottomTabs();
+          main.scrollTop = 0;
+
+          if (currentScreen === 'oggi_home') renderOggiHome();
+          if (currentScreen === 'oggi_anteprima_1') renderOggiAnteprima();
+          if (currentScreen === 'albero_home') renderAlberoHome();
+          if (currentScreen === 'albero_promemoria') renderAlberoPromemoria();
+          if (currentScreen === 'albero_calendario') renderAlberoCalendario();
+          if (currentScreen === 'archivio_home') renderArchivioWheel();
+          if (currentScreen === 'archivio_vecchie_foto') renderRicordiMonthScreen();
+          if (currentScreen === 'archivio_ricordo_dettaglio') renderRicordoDettaglio();
+          if (currentScreen === 'archivio_capsula') renderCapsulaGrid();
+          if (currentScreen === 'archivio_capsula_scrivi') renderCapsulaScrivi();
+          if (currentScreen === 'archivio_ricettario') renderRicettarioGrid();
+          if (currentScreen === 'interattivita_home') renderInterattivitaWheel();
+          if (currentScreen === 'interattivita_quiz_svolgere') renderQuizStack();
+          if (currentScreen === 'interattivita_vocabolario') renderVocabGrid();
+          if (currentScreen === 'interattivita_interviste') renderInterviewsCarousel();
+          if (currentScreen === 'profilo_traguardi') renderTraguardiScreen();
+        }
+
+        // ============================================================
+        // TAB 1: OGGI
+        // ============================================================
+        var oggiMemories = [
+          { id: 'mem-1', title: "Notti d'agosto", caption: '' },
+          { id: 'mem-2', title: 'Nonni giovani', caption: '' },
+          { id: 'mem-3', title: 'Scottati ma felici', caption: '' },
+          { id: 'mem-4', title: 'Capodanno', caption: '' },
+          { id: 'mem-5', title: 'Maturità', caption: '' },
+        ];
+        var oggiState = {
+          draftTitle: 'Estate',
+          draftCaption: '',
+          photoStep: 1,
+          photoDragX: 0,
+          isDragging: false,
+          startX: 0,
+          startTime: 0,
+          dragDist: 0,
+          activePointer: false,
+        };
+
+        function renderOggiHome() {
+          var grid = document.getElementById('oggi-memories-grid');
+          var html = '';
+          for (var i = 0; i < oggiMemories.length; i++) {
+            var m = oggiMemories[i];
+            html +=
+              '<button type="button" data-oggi-mem="' +
+              escapeHtml(m.id) +
+              '" class="w-full h-[158px] rounded-[20px] border border-black bg-white p-2.5 flex flex-col justify-between gap-2 text-left transition-colors hover:bg-neutral-100 active:bg-neutral-200 cursor-pointer">' +
+              '<div class="relative rounded-xl border border-black bg-white overflow-hidden select-none w-full flex-1 min-h-0">' +
+              xPlaceholderSvg() +
+              '</div>' +
+              '<div class="w-full flex items-center justify-between gap-1.5 px-0.5 shrink-0">' +
+              '<span class="text-xs font-medium text-black truncate">' +
+              escapeHtml(m.title) +
+              '</span>' +
+              '<svg class="w-4 h-4 text-black shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>' +
+              '</div></button>';
+          }
+          html +=
+            '<button id="btn-oggi-new-mem" type="button" aria-label="Aggiungi un nuovo ricordo" class="w-full h-[158px] rounded-[20px] border border-black bg-white flex items-center justify-center transition-colors hover:bg-neutral-100 active:bg-neutral-200 cursor-pointer">' +
+            '<svg class="w-9 h-9 text-black" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg>' +
+            '</button>';
+          grid.innerHTML = html;
+
+          var memBtns = grid.querySelectorAll('button[data-oggi-mem]');
+          for (var j = 0; j < memBtns.length; j++) {
+            memBtns[j].addEventListener('click', function () {
+              showToast('Qui potrai aprire e rivedere questo ricordo.');
+            });
+          }
+
+          document.getElementById('btn-oggi-new-mem').addEventListener('click', function () {
+            oggiState.draftTitle = 'Estate';
+            oggiState.draftCaption = '';
+            oggiState.photoStep = 1;
+            oggiState.photoDragX = 0;
+            document.getElementById('oggi-draft-caption').value = '';
+            nav.push('oggi_anteprima_1');
+          });
+        }
+
+        function renderOggiAnteprima() {
+          var carousel = document.getElementById('oggi-photo-carousel');
+          var stride = 276;
+          var slots = [oggiState.photoStep - 1, oggiState.photoStep, oggiState.photoStep + 1];
+          var html = '';
+          for (var i = 0; i < slots.length; i++) {
+            var slot = slots[i];
+            var rel = slot - oggiState.photoStep + oggiState.photoDragX / stride;
+            var x = rel * stride;
+            var isCenter = slot === oggiState.photoStep;
+            html +=
+              '<button type="button" data-oggi-slot="' +
+              slot +
+              '" aria-label="' +
+              (isCenter ? 'Riquadro fotografia' : 'Scorri alla fotografia') +
+              '" style="transform: translate3d(' +
+              x +
+              'px, 0, 0); transition: ' +
+              (oggiState.isDragging ? 'none' : 'transform 280ms cubic-bezier(0.22, 1, 0.36, 1)') +
+              ';" class="absolute w-[260px] h-[196px] rounded-none border border-black bg-white p-0 overflow-hidden focus-visible:outline-2 focus-visible:outline-black cursor-pointer ' +
+              (isCenter ? 'z-20' : 'z-10') +
+              '">' +
+              '<div class="relative w-full h-full bg-white overflow-hidden select-none">' +
+              xPlaceholderSvg() +
+              '</div></button>';
+          }
+          carousel.innerHTML = html;
+
+          var btns = carousel.querySelectorAll('button[data-oggi-slot]');
+          for (var j = 0; j < btns.length; j++) {
+            btns[j].addEventListener('click', function () {
+              if (oggiState.dragDist >= 8) return;
+              var slotVal = Number(this.getAttribute('data-oggi-slot'));
+              if (slotVal === oggiState.photoStep) {
+                showToast('Puoi caricare materiale da galleria/dal dispositivo.');
+              } else {
+                oggiState.photoStep = slotVal;
+                renderOggiAnteprima();
+              }
+            });
+          }
+        }
+
+        (function setupOggiEvents() {
+          var carousel = document.getElementById('oggi-photo-carousel');
+          carousel.addEventListener('pointerdown', function (e) {
+            oggiState.activePointer = true;
+            oggiState.startX = e.clientX;
+            oggiState.startTime = Date.now();
+            oggiState.dragDist = 0;
+            oggiState.isDragging = true;
+          });
+          carousel.addEventListener('pointermove', function (e) {
+            if (!oggiState.activePointer) return;
+            var dx = e.clientX - oggiState.startX;
+            oggiState.dragDist = Math.max(oggiState.dragDist, Math.abs(dx));
+            if (oggiState.dragDist >= 8) {
+              try {
+                if (!carousel.hasPointerCapture(e.pointerId)) carousel.setPointerCapture(e.pointerId);
+              } catch (_) {}
+              oggiState.photoDragX = dx;
+              var stride = 276;
+              var btns = carousel.querySelectorAll('button[data-oggi-slot]');
+              for (var i = 0; i < btns.length; i++) {
+                var s = Number(btns[i].getAttribute('data-oggi-slot'));
+                var x = (s - oggiState.photoStep + dx / stride) * stride;
+                btns[i].style.transition = 'none';
+                btns[i].style.transform = 'translate3d(' + x + 'px, 0, 0)';
+              }
+            }
+          });
+          function endOggiDrag(e) {
+            if (!oggiState.activePointer) return;
+            oggiState.activePointer = false;
+            var elapsed = Math.max(16, Date.now() - oggiState.startTime);
+            oggiState.isDragging = false;
+            try {
+              if (carousel.hasPointerCapture(e.pointerId)) carousel.releasePointerCapture(e.pointerId);
+            } catch (_) {}
+            var moved = Math.abs(oggiState.photoDragX);
+            var velocity = moved / elapsed;
+            if (moved >= 44 || (moved >= 18 && velocity >= 0.35)) {
+              oggiState.photoStep += oggiState.photoDragX < 0 ? 1 : -1;
+            }
+            oggiState.photoDragX = 0;
+            renderOggiAnteprima();
+          }
+          carousel.addEventListener('pointerup', endOggiDrag);
+          carousel.addEventListener('pointercancel', endOggiDrag);
+
+          document.getElementById('oggi-draft-caption').addEventListener('input', function (e) {
+            oggiState.draftCaption = e.target.value;
+          });
+          document.getElementById('oggi-btn-confirm').addEventListener('click', function () {
+            if (oggiState.draftCaption.trim().length > 0) {
+              oggiMemories.push({
+                id: 'mem-' + Date.now(),
+                title: oggiState.draftTitle || 'Estate',
+                caption: oggiState.draftCaption,
+              });
+            }
+            showConfirmationPopup('Salvataggio riuscito', function () {
+              nav.resetToRoot();
+            });
+          });
+        })();
+
+        // ============================================================
+        // TAB 2: ALBERO GENEALOGICO (FLUID ZOOM CROSSFADE TREE)
+        // ============================================================
+        var LAYER_PEOPLE = {
+          gen0: [
+            { id: 'fratello', name: 'Marco', fullName: 'Marco Rossi', relation: 'Fratello', birthDate: '14/03/1991', info: 'Informazioni aggiuntive segnaposto.', attachments: [{ name: 'foto_infanzia.jpg', kind: 'file' }, { name: 'racconto_marco.mp3', kind: 'audio' }], x: -105, y: -165, nextZoomInLayer: { kind: 'children', parentId: 'fratello' } },
+            { id: 'sorella', name: 'Elena', fullName: 'Elena Rossi', relation: 'Sorella', birthDate: '22/07/1993', info: 'Informazioni aggiuntive segnaposto.', attachments: [{ name: 'foto_estate.jpg', kind: 'file' }, { name: 'nota_elena.mp3', kind: 'audio' }], x: 95, y: -145, nextZoomInLayer: { kind: 'children', parentId: 'sorella' } },
+            { id: 'io', name: 'Io', fullName: 'Matteo Rossi (Io)', relation: 'Profilo principale', birthDate: '08/11/1996', info: 'Informazioni aggiuntive segnaposto.', attachments: [{ name: 'ritratto.jpg', kind: 'file' }, { name: 'diario_vocale.mp3', kind: 'audio' }], x: -45, y: 0, spouseId: 'partner', nextZoomInLayer: { kind: 'children', parentId: 'io' } },
+            { id: 'partner', name: 'Chiara', fullName: 'Chiara Bianchi', relation: 'Moglie', birthDate: '19/05/1997', info: 'Informazioni aggiuntive segnaposto.', attachments: [{ name: 'foto_matrimonio.jpg', kind: 'file' }], x: 45, y: 0, spouseId: 'io', nextZoomInLayer: { kind: 'children', parentId: 'io' } },
+            { id: 'fratello_2', name: 'Luca', fullName: 'Luca Rossi', relation: 'Fratello', birthDate: '03/09/1999', info: 'Informazioni aggiuntive segnaposto.', attachments: [{ name: 'nota_vocale.mp3', kind: 'audio' }], x: -100, y: 155, nextZoomInLayer: { kind: 'children', parentId: 'fratello_2' } },
+            { id: 'sorella_2', name: 'Sofia', fullName: 'Sofia Rossi', relation: 'Sorella', birthDate: '27/01/2002', info: 'Informazioni aggiuntive segnaposto.', attachments: [{ name: 'ricordo_scuola.jpg', kind: 'file' }, { name: 'messaggio_sofia.mp3', kind: 'audio' }], x: 95, y: 165, nextZoomInLayer: { kind: 'children', parentId: 'sorella_2' } },
+          ],
+          'gen-1': [
+            { id: 'zio_pat', name: 'Carlo', fullName: 'Carlo Rossi', relation: 'Zio paterno', birthDate: '12/04/1963', info: 'Informazioni aggiuntive segnaposto.', attachments: [{ name: 'intervista_zio.mp3', kind: 'audio' }], x: -110, y: -165, spouseId: 'zia_pat', nextZoomInLayer: { kind: 'children', parentId: 'zio_pat' } },
+            { id: 'zia_pat', name: 'Marta', fullName: 'Marta Conti', relation: 'Zia acquisita', birthDate: '30/08/1965', info: 'Informazioni aggiuntive segnaposto.', attachments: [{ name: 'foto_marta.jpg', kind: 'file' }], x: -20, y: -165, spouseId: 'zio_pat', nextZoomInLayer: { kind: 'children', parentId: 'zio_pat' } },
+            { id: 'padre', name: 'Paolo', fullName: 'Paolo Rossi', relation: 'Padre', birthDate: '05/02/1966', info: 'Informazioni aggiuntive segnaposto.', attachments: [{ name: 'foto_matrimonio.jpg', kind: 'file' }, { name: 'ricordo_papa.mp3', kind: 'audio' }], x: -45, y: -10, spouseId: 'madre', nextZoomInLayer: { kind: 'gen0' } },
+            { id: 'madre', name: 'Anna', fullName: 'Anna Verdi', relation: 'Madre', birthDate: '18/10/1968', info: 'Informazioni aggiuntive segnaposto.', attachments: [{ name: 'ricettario_famiglia.pdf', kind: 'file' }, { name: 'voce_mamma.mp3', kind: 'audio' }], x: 45, y: -10, spouseId: 'padre', nextZoomInLayer: { kind: 'gen0' } },
+            { id: 'zio_roberto', name: 'Roberto', fullName: 'Roberto Rossi', relation: 'Zio paterno', birthDate: '24/06/1970', info: 'Informazioni aggiuntive segnaposto.', attachments: [{ name: 'foto_roberto.jpg', kind: 'file' }], x: -105, y: 145, nextZoomInLayer: { kind: 'children', parentId: 'zio_roberto' } },
+            { id: 'zia_mat', name: 'Lucia', fullName: 'Lucia Verdi', relation: 'Zia materna', birthDate: '11/12/1971', info: 'Informazioni aggiuntive segnaposto.', attachments: [{ name: 'foto_mare.jpg', kind: 'file' }, { name: 'audio_lucia.mp3', kind: 'audio' }], x: 20, y: 155, spouseId: 'zio_mat', nextZoomInLayer: { kind: 'children', parentId: 'zia_mat' } },
+            { id: 'zio_mat', name: 'Franco', fullName: 'Franco Moretti', relation: 'Zio acquisito', birthDate: '09/03/1969', info: 'Informazioni aggiuntive segnaposto.', attachments: [{ name: 'foto_franco.jpg', kind: 'file' }], x: 110, y: 155, spouseId: 'zia_mat', nextZoomInLayer: { kind: 'children', parentId: 'zia_mat' } },
+          ],
+          'gen-2': [
+            { id: 'nonno_pat', name: 'Giuseppe', fullName: 'Giuseppe Rossi', relation: 'Nonno paterno', birthDate: '15/01/1936', info: 'Informazioni aggiuntive segnaposto.', attachments: [{ name: 'foto_1958.jpg', kind: 'file' }, { name: 'racconto_nonno.mp3', kind: 'audio' }], x: -105, y: -120, spouseId: 'nonna_pat', nextZoomInLayer: { kind: 'gen-1' } },
+            { id: 'nonna_pat', name: 'Maria', fullName: 'Maria Ferri', relation: 'Nonna paterna', birthDate: '28/09/1939', info: 'Informazioni aggiuntive segnaposto.', attachments: [{ name: 'lettera_antica.pdf', kind: 'file' }], x: -15, y: -120, spouseId: 'nonno_pat', nextZoomInLayer: { kind: 'gen-1' } },
+            { id: 'nonno_mat', name: 'Luigi', fullName: 'Luigi Verdi', relation: 'Nonno materno', birthDate: '04/05/1938', info: 'Informazioni aggiuntive segnaposto.', attachments: [{ name: 'foto_lavoro.jpg', kind: 'file' }], x: 15, y: 115, spouseId: 'nonna_mat', nextZoomInLayer: { kind: 'gen-1' } },
+            { id: 'nonna_mat', name: 'Rosa', fullName: 'Rosa Galli', relation: 'Nonna materna', birthDate: '17/11/1941', info: 'Informazioni aggiuntive segnaposto.', attachments: [{ name: 'quaderno_ricette.pdf', kind: 'file' }, { name: 'canto_nonna.mp3', kind: 'audio' }], x: 105, y: 115, spouseId: 'nonno_mat', nextZoomInLayer: { kind: 'gen-1' } },
+          ],
+          'gen-3': [
+            { id: 'bisnonno_1', name: 'Antonio', fullName: 'Antonio Rossi', relation: 'Bisnonno paterno', birthDate: '10/06/1908', info: 'Informazioni aggiuntive segnaposto.', attachments: [{ name: 'documento_1930.pdf', kind: 'file' }], x: -105, y: -120, spouseId: 'bisnonna_1', nextZoomInLayer: { kind: 'gen-2' } },
+            { id: 'bisnonna_1', name: 'Teresa', fullName: 'Teresa Lombardi', relation: 'Bisnonna paterna', birthDate: '21/03/1911', info: 'Informazioni aggiuntive segnaposto.', attachments: [{ name: 'ritratto_epoca.jpg', kind: 'file' }], x: -15, y: -120, spouseId: 'bisnonno_1', nextZoomInLayer: { kind: 'gen-2' } },
+            { id: 'bisnonno_2', name: 'Pietro', fullName: 'Pietro Verdi', relation: 'Bisnonno materno', birthDate: '07/12/1910', info: 'Informazioni aggiuntive segnaposto.', attachments: [{ name: 'foto_paese.jpg', kind: 'file' }], x: 15, y: 115, spouseId: 'bisnonna_2', nextZoomInLayer: { kind: 'gen-2' } },
+            { id: 'bisnonna_2', name: 'Giulia', fullName: 'Giulia Rinaldi', relation: 'Bisnonna materna', birthDate: '16/08/1914', info: 'Informazioni aggiuntive segnaposto.', attachments: [{ name: 'lettera_1940.pdf', kind: 'file' }], x: 105, y: 115, spouseId: 'bisnonno_2', nextZoomInLayer: { kind: 'gen-2' } },
+          ],
+          'children:zio_pat': [
+            { id: 'cugino_1', name: 'Gabriele', fullName: 'Gabriele Rossi', relation: 'Cugino (figlio di Carlo)', birthDate: '25/04/1991', info: 'Informazioni aggiuntive segnaposto.', attachments: [{ name: 'foto_gabriele.jpg', kind: 'file' }], x: -85, y: -70, spouseId: 'cugina_coniuge', nextZoomInLayer: { kind: 'children', parentId: 'cugino_1' } },
+            { id: 'cugina_coniuge', name: 'Valeria', fullName: 'Valeria Neri', relation: 'Moglie di Gabriele', birthDate: '13/09/1992', info: 'Informazioni aggiuntive segnaposto.', attachments: [{ name: 'foto_valeria.jpg', kind: 'file' }], x: 10, y: -70, spouseId: 'cugino_1', nextZoomInLayer: { kind: 'children', parentId: 'cugino_1' } },
+            { id: 'cugina_1', name: 'Sara', fullName: 'Sara Rossi', relation: 'Cugina (figlia di Carlo)', birthDate: '02/06/1995', info: 'Informazioni aggiuntive segnaposto.', attachments: [{ name: 'foto_sara.jpg', kind: 'file' }, { name: 'audio_sara.mp3', kind: 'audio' }], x: 75, y: 95 },
+          ],
+          'children:cugino_1': [
+            { id: 'figlio_cugino', name: 'Leo', fullName: 'Leo Rossi', relation: 'Figlio di Gabriele', birthDate: '19/10/2021', info: 'Informazioni aggiuntive segnaposto.', attachments: [{ name: 'foto_nascita.jpg', kind: 'file' }], x: 0, y: 0 },
+          ],
+          'children:zio_roberto': [
+            { id: 'cugino_rob', name: 'Andrea', fullName: 'Andrea Rossi', relation: 'Cugino (figlio di Roberto)', birthDate: '08/02/1998', info: 'Informazioni aggiuntive segnaposto.', attachments: [{ name: 'foto_andrea.jpg', kind: 'file' }], x: 0, y: 0 },
+          ],
+          'children:zia_mat': [
+            { id: 'cugino_2', name: 'Lorenzo', fullName: 'Lorenzo Moretti', relation: 'Cugino (figlio di Lucia)', birthDate: '14/07/2000', info: 'Informazioni aggiuntive segnaposto.', attachments: [{ name: 'foto_lorenzo.jpg', kind: 'file' }], x: -65, y: -60, nextZoomInLayer: { kind: 'children', parentId: 'cugino_2' } },
+            { id: 'cugina_2', name: 'Beatrice', fullName: 'Beatrice Moretti', relation: 'Cugina (figlia di Lucia)', birthDate: '29/11/2003', info: 'Informazioni aggiuntive segnaposto.', attachments: [{ name: 'foto_beatrice.jpg', kind: 'file' }], x: 75, y: 75 },
+          ],
+          'children:cugino_2': [
+            { id: 'figlio_cugino_2', name: 'Emma', fullName: 'Emma Moretti', relation: 'Figlia di Lorenzo', birthDate: '06/05/2024', info: 'Informazioni aggiuntive segnaposto.', attachments: [{ name: 'foto_emma.jpg', kind: 'file' }], x: 0, y: 0 },
+          ],
+          'children:io': [
+            { id: 'figlio_io_1', name: 'Tommaso', fullName: 'Tommaso Rossi', relation: 'Figlio', birthDate: '11/03/2023', info: 'Informazioni aggiuntive segnaposto.', attachments: [{ name: 'foto_tommaso.jpg', kind: 'file' }, { name: 'prima_parola.mp3', kind: 'audio' }], x: -75, y: -55 },
+            { id: 'figlio_io_2', name: 'Alice', fullName: 'Alice Rossi', relation: 'Figlia', birthDate: '20/08/2025', info: 'Informazioni aggiuntive segnaposto.', attachments: [{ name: 'foto_alice.jpg', kind: 'file' }], x: 75, y: 65 },
+          ],
+          'children:fratello': [
+            { id: 'nipote_f', name: 'Davide', fullName: 'Davide Rossi', relation: 'Nipote (figlio di Marco)', birthDate: '17/09/2022', info: 'Informazioni aggiuntive segnaposto.', attachments: [{ name: 'foto_davide.jpg', kind: 'file' }], x: 0, y: 0 },
+          ],
+          'children:sorella': [
+            { id: 'nipote_s', name: 'Ginevra', fullName: 'Ginevra Rossi', relation: 'Nipote (figlia di Elena)', birthDate: '04/04/2024', info: 'Informazioni aggiuntive segnaposto.', attachments: [{ name: 'foto_ginevra.jpg', kind: 'file' }], x: 0, y: 0 },
+          ],
+          'children:fratello_2': [
+            { id: 'nipote_m', name: 'Edoardo', fullName: 'Edoardo Rossi', relation: 'Nipote (figlio di Luca)', birthDate: '23/01/2025', info: 'Informazioni aggiuntive segnaposto.', attachments: [{ name: 'foto_edoardo.jpg', kind: 'file' }], x: 0, y: 0 },
+          ],
+          'children:sorella_2': [
+            { id: 'nipote_so', name: 'Noemi', fullName: 'Noemi Rossi', relation: 'Nipote (figlia di Sofia)', birthDate: '15/03/2026', info: 'Informazioni aggiuntive segnaposto.', attachments: [{ name: 'foto_noemi.jpg', kind: 'file' }], x: 0, y: 0 },
+          ],
+        };
+
+        function getLayerKey(layer) {
+          return layer.kind === 'children' ? 'children:' + layer.parentId : layer.kind;
+        }
+
+        function getZoomOutLayer(layer) {
+          if (layer.kind === 'gen0') return { kind: 'gen-1' };
+          if (layer.kind === 'gen-1') return { kind: 'gen-2' };
+          if (layer.kind === 'gen-2') return { kind: 'gen-3' };
+          if (layer.kind === 'gen-3') return null;
+          if (
+            layer.parentId === 'zio_pat' ||
+            layer.parentId === 'zia_mat' ||
+            layer.parentId === 'zio_roberto'
+          ) {
+            return { kind: 'gen-1' };
+          }
+          if (layer.parentId === 'cugino_1') return { kind: 'children', parentId: 'zio_pat' };
+          if (layer.parentId === 'cugino_2') return { kind: 'children', parentId: 'zia_mat' };
+          return { kind: 'gen0' };
+        }
+
+        function buildSpouseConnectors(people) {
+          var byId = {};
+          for (var i = 0; i < people.length; i++) byId[people[i].id] = people[i];
+          var seen = {};
+          var paths = [];
+          for (var j = 0; j < people.length; j++) {
+            var p = people[j];
+            if (!p.spouseId) continue;
+            var spouse = byId[p.spouseId];
+            if (!spouse) continue;
+            var pairKey = [p.id, spouse.id].sort().join('--');
+            if (seen[pairKey]) continue;
+            seen[pairKey] = true;
+            paths.push({ x1: p.x, y1: p.y - 8, x2: spouse.x, y2: spouse.y - 8 });
+          }
+          return paths;
+        }
+
+        var ZOOM_OUT_THRESHOLD = 0.76;
+        var ZOOM_IN_THRESHOLD = 1.3;
+        var LAYER_TRANSITION_MS = 420;
+
+        var treeState = {
+          layer: { kind: 'gen0' },
+          localScale: 1,
+          pan: { x: 0, y: 0 },
+          isGesturing: false,
+          transitionStage: 'idle',
+          selectedPerson: null,
+          uploadedFilesMap: {},
+          activePointers: new Map(),
+          lastPanPoint: null,
+          lastPinchDist: null,
+          dragDistance: 0,
+          hasCapturedDrag: false,
+          cooldownUntil: 0,
+          wheelTimer: null,
+          cleanupTimer: null,
+          raf1: null,
+          raf2: null,
+        };
+
+        function buildTreeLayerHtml(people, interactive) {
+          var connectors = buildSpouseConnectors(people);
+          var html = '';
+          if (connectors.length > 0) {
+            html +=
+              '<svg class="overflow-visible absolute top-0 left-0 pointer-events-none" width="1" height="1" aria-hidden="true">';
+            for (var i = 0; i < connectors.length; i++) {
+              var c = connectors[i];
+              html +=
+                '<line x1="' +
+                c.x1 +
+                '" y1="' +
+                c.y1 +
+                '" x2="' +
+                c.x2 +
+                '" y2="' +
+                c.y2 +
+                '" stroke="#000000" stroke-width="1" />';
+            }
+            html += '</svg>';
+          }
+          for (var j = 0; j < people.length; j++) {
+            var p = people[j];
+            html +=
+              '<div style="left:' +
+              p.x +
+              'px;top:' +
+              p.y +
+              'px;transform:translate(-50%,-50%);" class="absolute flex flex-col items-center ' +
+              (interactive ? 'pointer-events-auto' : 'pointer-events-none') +
+              '">' +
+              '<button type="button" data-person-id="' +
+              p.id +
+              '" ' +
+              (interactive ? '' : 'tabindex="-1"') +
+              ' aria-label="Apri scheda di ' +
+              escapeHtml(p.fullName) +
+              '" class="w-16 h-16 rounded-none cursor-pointer focus-visible:outline-2 focus-visible:outline-black">' +
+              '<div class="relative rounded-none border border-black bg-white overflow-hidden select-none w-16 h-16">' +
+              xPlaceholderSvg() +
+              '</div></button>' +
+              '<span class="mt-1.5 text-xs font-normal text-black whitespace-nowrap bg-white">' +
+              escapeHtml(p.name) +
+              '</span></div>';
+          }
+          return html;
+        }
+
+        function computeTreePreThresholdOpacity(scale, people) {
+          var hasOut = getZoomOutLayer(treeState.layer) !== null;
+          var hasIn = people.some(function (p) {
+            return Boolean(p.nextZoomInLayer);
+          });
+          if (scale > 1.14 && hasIn) {
+            return Math.max(0.74, 1 - ((scale - 1.14) / (ZOOM_IN_THRESHOLD - 1.14)) * 0.26);
+          }
+          if (scale < 0.88 && hasOut) {
+            return Math.max(0.74, 1 - ((0.88 - scale) / (0.88 - ZOOM_OUT_THRESHOLD)) * 0.26);
+          }
+          return 1;
+        }
+
+        function applyActiveTreeTransform() {
+          var activeEl = document.getElementById('family-tree-active-layer');
+          var people = LAYER_PEOPLE[getLayerKey(treeState.layer)] || [];
+          var opacity =
+            treeState.transitionStage === 'prep'
+              ? 0
+              : treeState.transitionStage === 'run'
+                ? 1
+                : computeTreePreThresholdOpacity(treeState.localScale, people);
+
+          var transition =
+            treeState.transitionStage === 'prep' || treeState.isGesturing
+              ? 'none'
+              : treeState.transitionStage === 'run'
+                ? 'transform ' +
+                  LAYER_TRANSITION_MS +
+                  'ms cubic-bezier(0.22, 1, 0.36, 1), opacity ' +
+                  Math.round(LAYER_TRANSITION_MS * 0.85) +
+                  'ms ease-out'
+                : 'transform 320ms cubic-bezier(0.22, 1, 0.36, 1), opacity 260ms ease-out';
+
+          activeEl.style.transition = transition;
+          activeEl.style.transform =
+            'translate(50%, 50%) translate(' +
+            treeState.pan.x +
+            'px, ' +
+            treeState.pan.y +
+            'px) scale(' +
+            treeState.localScale +
+            ')';
+          activeEl.style.transformOrigin = '0 0';
+          activeEl.style.opacity = String(opacity);
+        }
+
+        function renderActiveTreeNodes() {
+          var activeEl = document.getElementById('family-tree-active-layer');
+          var people = LAYER_PEOPLE[getLayerKey(treeState.layer)] || [];
+          activeEl.innerHTML = buildTreeLayerHtml(people, true);
+
+          var btns = activeEl.querySelectorAll('button[data-person-id]');
+          for (var i = 0; i < btns.length; i++) {
+            btns[i].addEventListener('click', function (e) {
+              e.stopPropagation();
+              if (treeState.dragDistance >= 6) return;
+              var pid = this.getAttribute('data-person-id');
+              for (var j = 0; j < people.length; j++) {
+                if (people[j].id === pid) {
+                  openPersonModal(people[j]);
+                  break;
+                }
+              }
+            });
+          }
+        }
+
+        function enterTreeLayer(nextLayer, direction, focalPerson) {
+          if (treeState.raf1) cancelAnimationFrame(treeState.raf1);
+          if (treeState.raf2) cancelAnimationFrame(treeState.raf2);
+          if (treeState.cleanupTimer) clearTimeout(treeState.cleanupTimer);
+          if (treeState.wheelTimer) clearTimeout(treeState.wheelTimer);
+
+          treeState.cooldownUntil = Date.now() + LAYER_TRANSITION_MS;
+
+          var exitEl = document.getElementById('family-tree-exiting-layer');
+          var prevPeople = LAYER_PEOPLE[getLayerKey(treeState.layer)] || [];
+          var curScale = treeState.localScale;
+          var curPan = treeState.pan;
+          var curOpacity = computeTreePreThresholdOpacity(curScale, prevPeople);
+
+          var toScale = curScale;
+          var toPan = curPan;
+          if (direction === 'in') {
+            toScale = Math.max(2.05, curScale * 1.9);
+            var fx = focalPerson ? focalPerson.x : -curPan.x / curScale;
+            var fy = focalPerson ? focalPerson.y : -curPan.y / curScale;
+            toPan = { x: -fx * toScale, y: -fy * toScale };
+          } else {
+            toScale = Math.min(0.42, curScale * 0.48);
+            toPan = { x: curPan.x * 0.35, y: curPan.y * 0.35 };
+          }
+
+          exitEl.innerHTML = buildTreeLayerHtml(prevPeople, false);
+          exitEl.style.transition = 'none';
+          exitEl.style.transformOrigin = '0 0';
+          exitEl.style.transform =
+            'translate(50%, 50%) translate(' +
+            curPan.x +
+            'px, ' +
+            curPan.y +
+            'px) scale(' +
+            curScale +
+            ')';
+          exitEl.style.opacity = String(curOpacity);
+          exitEl.classList.remove('hidden');
+
+          treeState.isGesturing = false;
+          treeState.transitionStage = 'prep';
+          treeState.layer = nextLayer;
+          treeState.localScale = direction === 'in' ? 0.56 : 1.66;
+          treeState.pan = { x: 0, y: 0 };
+
+          renderActiveTreeNodes();
+          applyActiveTreeTransform();
+
+          treeState.raf1 = requestAnimationFrame(function () {
+            treeState.raf2 = requestAnimationFrame(function () {
+              treeState.transitionStage = 'run';
+              treeState.localScale = 1;
+              treeState.pan = { x: 0, y: 0 };
+              applyActiveTreeTransform();
+
+              exitEl.style.transition =
+                'transform ' +
+                LAYER_TRANSITION_MS +
+                'ms cubic-bezier(0.22, 1, 0.36, 1), opacity ' +
+                Math.round(LAYER_TRANSITION_MS * 0.72) +
+                'ms ease-out';
+              exitEl.style.transform =
+                'translate(50%, 50%) translate(' +
+                toPan.x +
+                'px, ' +
+                toPan.y +
+                'px) scale(' +
+                toScale +
+                ')';
+              exitEl.style.opacity = '0';
+            });
+          });
+
+          treeState.cleanupTimer = setTimeout(function () {
+            exitEl.classList.add('hidden');
+            exitEl.innerHTML = '';
+            treeState.transitionStage = 'idle';
+          }, LAYER_TRANSITION_MS + 20);
+        }
+
+        function handleTreeZoomGesture(nextScaleRaw, focalOffset) {
+          if (Date.now() < treeState.cooldownUntil) return;
+          var prevScale = treeState.localScale;
+          var prevPan = treeState.pan;
+          var nextScale = Math.max(0.68, Math.min(1.42, nextScaleRaw));
+
+          var fxScreen = focalOffset ? focalOffset.dx : 0;
+          var fyScreen = focalOffset ? focalOffset.dy : 0;
+          var ratio = prevScale > 0 ? nextScale / prevScale : 1;
+          var nextPan = {
+            x: fxScreen - (fxScreen - prevPan.x) * ratio,
+            y: fyScreen - (fyScreen - prevPan.y) * ratio,
+          };
+
+          if (nextScale <= ZOOM_OUT_THRESHOLD) {
+            var upper = getZoomOutLayer(treeState.layer);
+            if (upper) {
+              enterTreeLayer(upper, 'out', null);
+              return;
+            }
+            treeState.localScale = ZOOM_OUT_THRESHOLD;
+            applyActiveTreeTransform();
+            return;
+          }
+
+          if (nextScale >= ZOOM_IN_THRESHOLD) {
+            var fx = (fxScreen - prevPan.x) / prevScale;
+            var fy = (fyScreen - prevPan.y) / prevScale;
+            var people = LAYER_PEOPLE[getLayerKey(treeState.layer)] || [];
+            var closest = null;
+            var bestDist = Infinity;
+            for (var i = 0; i < people.length; i++) {
+              if (!people[i].nextZoomInLayer) continue;
+              var d = Math.hypot(people[i].x - fx, people[i].y - fy);
+              if (d < bestDist) {
+                bestDist = d;
+                closest = people[i];
+              }
+            }
+            if (closest && closest.nextZoomInLayer) {
+              enterTreeLayer(closest.nextZoomInLayer, 'in', closest);
+              return;
+            }
+            treeState.localScale = ZOOM_IN_THRESHOLD;
+            applyActiveTreeTransform();
+            return;
+          }
+
+          treeState.localScale = nextScale;
+          treeState.pan = nextPan;
+          applyActiveTreeTransform();
+        }
+
+        function openPersonModal(person) {
+          treeState.selectedPerson = person;
+          document.getElementById('person-modal-fullname').textContent = person.fullName;
+          document.getElementById('person-modal-relation').textContent = person.relation;
+          document.getElementById('person-modal-birthdate').textContent = person.birthDate;
+          document.getElementById('person-modal-info').textContent = person.info;
+          renderPersonAttachments(person);
+          document.getElementById('family-tree-person-modal').classList.remove('hidden');
+          document.getElementById('btn-tree-fullscreen').classList.add('hidden');
+        }
+
+        function renderPersonAttachments(person) {
+          var list = person.attachments.concat(treeState.uploadedFilesMap[person.id] || []);
+          var html = '';
+          for (var i = 0; i < list.length; i++) {
+            var item = list[i];
+            var iconSvg =
+              item.kind === 'audio'
+                ? '<svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>'
+                : '<svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>';
+            html +=
+              '<div class="flex items-center gap-1.5 text-[11px] text-black min-w-0">' +
+              iconSvg +
+              '<span class="truncate">' +
+              escapeHtml(item.name) +
+              '</span></div>';
+          }
+          document.getElementById('person-modal-attachments').innerHTML = html;
+        }
+
+        function renderAlberoHome() {
+          var topRow = document.getElementById('albero-top-row');
+          var addBtn = document.getElementById('btn-albero-aggiungi-parente');
+          var fsBtn = document.getElementById('btn-tree-fullscreen');
+
+          topRow.classList.toggle('hidden', appState.isTreeFullscreen);
+          addBtn.classList.toggle('hidden', appState.isTreeFullscreen);
+          fsBtn.setAttribute(
+            'aria-label',
+            appState.isTreeFullscreen ? 'Esci da schermo intero' : 'Schermo intero'
+          );
+          fsBtn.innerHTML = appState.isTreeFullscreen
+            ? '<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 14 10 14 10 20"/><polyline points="20 10 14 10 14 4"/><line x1="14" x2="21" y1="10" y2="3"/><line x1="3" x2="10" y1="21" y2="14"/></svg>'
+            : '<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" x2="14" y1="3" y2="10"/><line x1="3" x2="10" y1="21" y2="14"/></svg>';
+
+          renderActiveTreeNodes();
+          applyActiveTreeTransform();
+        }
+
+        (function setupFamilyTreeEvents() {
+          var container = document.getElementById('family-tree-container');
+          container.addEventListener(
+            'wheel',
+            function (e) {
+              if (treeState.selectedPerson) return;
+              e.preventDefault();
+              if (Date.now() < treeState.cooldownUntil) return;
+              var rect = container.getBoundingClientRect();
+              var dx = e.clientX - (rect.left + rect.width / 2);
+              var dy = e.clientY - (rect.top + rect.height / 2);
+              var clampedDelta = Math.max(-70, Math.min(70, e.deltaY));
+              var factor = Math.exp(-clampedDelta * 0.0036);
+              treeState.isGesturing = true;
+              handleTreeZoomGesture(treeState.localScale * factor, { dx: dx, dy: dy });
+
+              if (treeState.wheelTimer) clearTimeout(treeState.wheelTimer);
+              treeState.wheelTimer = setTimeout(function () {
+                treeState.isGesturing = false;
+                if (Date.now() >= treeState.cooldownUntil) {
+                  treeState.localScale = 1;
+                  applyActiveTreeTransform();
+                }
+              }, 170);
+            },
+            { passive: false }
+          );
+
+          container.addEventListener('pointerdown', function (e) {
+            if (treeState.selectedPerson) return;
+            if (e.target.closest('button[data-tree-control="true"]')) return;
+            treeState.activePointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+            if (treeState.activePointers.size === 1) {
+              treeState.lastPanPoint = { x: e.clientX, y: e.clientY };
+              treeState.lastPinchDist = null;
+              treeState.dragDistance = 0;
+              treeState.hasCapturedDrag = false;
+            } else if (treeState.activePointers.size === 2) {
+              var pts = Array.from(treeState.activePointers.values());
+              treeState.lastPinchDist = Math.hypot(pts[1].x - pts[0].x, pts[1].y - pts[0].y);
+              treeState.lastPanPoint = null;
+              treeState.isGesturing = true;
+              if (!treeState.hasCapturedDrag) {
+                try {
+                  container.setPointerCapture(e.pointerId);
+                  treeState.hasCapturedDrag = true;
+                } catch (_) {}
+              }
+            }
+          });
+
+          container.addEventListener('pointermove', function (e) {
+            if (!treeState.activePointers.has(e.pointerId)) return;
+            treeState.activePointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+            if (treeState.activePointers.size === 1 && treeState.lastPanPoint) {
+              var dx = e.clientX - treeState.lastPanPoint.x;
+              var dy = e.clientY - treeState.lastPanPoint.y;
+              treeState.dragDistance += Math.hypot(dx, dy);
+              treeState.lastPanPoint = { x: e.clientX, y: e.clientY };
+              if (treeState.dragDistance >= 6 && !treeState.hasCapturedDrag) {
+                treeState.isGesturing = true;
+                try {
+                  container.setPointerCapture(e.pointerId);
+                  treeState.hasCapturedDrag = true;
+                } catch (_) {}
+              }
+              if (treeState.dragDistance >= 6) {
+                treeState.pan = { x: treeState.pan.x + dx, y: treeState.pan.y + dy };
+                applyActiveTreeTransform();
+              }
+            } else if (treeState.activePointers.size === 2) {
+              var pts = Array.from(treeState.activePointers.values());
+              var dist = Math.hypot(pts[1].x - pts[0].x, pts[1].y - pts[0].y);
+              if (treeState.lastPinchDist && treeState.lastPinchDist > 0) {
+                var rect = container.getBoundingClientRect();
+                var midX = (pts[0].x + pts[1].x) / 2 - (rect.left + rect.width / 2);
+                var midY = (pts[0].y + pts[1].y) / 2 - (rect.top + rect.height / 2);
+                var factor = dist / treeState.lastPinchDist;
+                treeState.isGesturing = true;
+                handleTreeZoomGesture(treeState.localScale * factor, { dx: midX, dy: midY });
+              }
+              treeState.lastPinchDist = dist;
+            }
+          });
+
+          function handleTreePointerUp(e) {
+            if (treeState.hasCapturedDrag) {
+              try {
+                if (container.hasPointerCapture(e.pointerId)) container.releasePointerCapture(e.pointerId);
+              } catch (_) {}
+            }
+            treeState.activePointers.delete(e.pointerId);
+            if (treeState.activePointers.size < 2) treeState.lastPinchDist = null;
+            if (treeState.activePointers.size === 1) {
+              treeState.lastPanPoint = Array.from(treeState.activePointers.values())[0];
+            } else {
+              treeState.lastPanPoint = null;
+              treeState.hasCapturedDrag = false;
+              treeState.isGesturing = false;
+              if (Date.now() >= treeState.cooldownUntil) {
+                treeState.localScale = 1;
+                applyActiveTreeTransform();
+              }
+            }
+          }
+          container.addEventListener('pointerup', handleTreePointerUp);
+          container.addEventListener('pointercancel', handleTreePointerUp);
+
+          document.getElementById('btn-tree-fullscreen').addEventListener('click', function () {
+            appState.isTreeFullscreen = !appState.isTreeFullscreen;
+            renderApp();
+          });
+
+          document.getElementById('btn-close-person-modal').addEventListener('click', function () {
+            treeState.selectedPerson = null;
+            document.getElementById('family-tree-person-modal').classList.add('hidden');
+            document.getElementById('btn-tree-fullscreen').classList.remove('hidden');
+          });
+
+          document.getElementById('btn-add-person-attachment').addEventListener('click', function () {
+            var p = treeState.selectedPerson;
+            if (!p) return;
+            var existing = treeState.uploadedFilesMap[p.id] || [];
+            var nextIndex = existing.length + 1;
+            var newItem =
+              nextIndex % 2 === 0
+                ? { name: 'audio_allegato_' + nextIndex + '.mp3', kind: 'audio' }
+                : { name: 'documento_allegato_' + nextIndex + '.pdf', kind: 'file' };
+            treeState.uploadedFilesMap[p.id] = existing.concat([newItem]);
+            renderPersonAttachments(p);
+          });
+        })();
+
+        // Albero calendar & sub-screens
+        var MONTH_NAMES = [
+          'Gennaio',
+          'Febbraio',
+          'Marzo',
+          'Aprile',
+          'Maggio',
+          'Giugno',
+          'Luglio',
+          'Agosto',
+          'Settembre',
+          'Ottobre',
+          'Novembre',
+          'Dicembre',
+        ];
+        var alberoData = {
+          photoSelected: false,
+          attachmentsSelected: false,
+          selectedDay: null,
+          editingEventId: null,
+          markedEvents: [
+            { id: 'ev-1', day: 15, month: 1, dateIso: '2026-01-15', title: 'Compleanno di Giuseppe Rossi' },
+            { id: 'ev-2', day: 27, month: 1, dateIso: '2026-01-27', title: 'Compleanno di Sofia Rossi' },
+            { id: 'ev-3', day: 5, month: 2, dateIso: '2026-02-05', title: 'Compleanno di Paolo Rossi' },
+            { id: 'ev-4', day: 14, month: 3, dateIso: '2026-03-14', title: 'Compleanno di Marco Rossi' },
+            { id: 'ev-5', day: 12, month: 4, dateIso: '2026-04-12', title: 'Compleanno di Carlo Rossi' },
+            { id: 'ev-6', day: 19, month: 5, dateIso: '2026-05-19', title: 'Compleanno di Chiara Bianchi' },
+            { id: 'ev-7', day: 22, month: 7, dateIso: '2026-07-22', title: 'Compleanno di Elena Rossi' },
+            { id: 'ev-8', day: 3, month: 9, dateIso: '2026-09-03', title: 'Compleanno di Luca Rossi' },
+            { id: 'ev-9', day: 18, month: 10, dateIso: '2026-10-18', title: 'Compleanno di Anna Verdi' },
+            { id: 'ev-10', day: 8, month: 11, dateIso: '2026-11-08', title: 'Compleanno di Matteo Rossi' },
+            { id: 'ev-11', day: 27, month: 11, dateIso: '2026-11-27', title: 'Anniversario di Paolo e Anna' },
+          ],
+        };
+
+        function renderAlberoPromemoria() {
+          var eventsByDay = {};
+          for (var i = 0; i < alberoData.markedEvents.length; i++) {
+            var ev = alberoData.markedEvents[i];
+            if (ev.day >= 1 && ev.day <= 28 && !eventsByDay[ev.day]) {
+              eventsByDay[ev.day] = ev;
+            }
+          }
+          var grid = document.getElementById('albero-calendar-days');
+          var html = '';
+          for (var d = 1; d <= 28; d++) {
+            var hasEvent = Boolean(eventsByDay[d]);
+            var isSelected = d === alberoData.selectedDay && hasEvent;
+            var cls = isSelected
+              ? 'border-2 border-black bg-black text-white font-semibold'
+              : hasEvent
+                ? 'border border-black bg-neutral-200 text-black font-medium hover:bg-neutral-300'
+                : 'border border-black/40 bg-white text-black hover:border-black';
+            html +=
+              '<button type="button" data-cal-day="' +
+              d +
+              '" aria-pressed="' +
+              isSelected +
+              '" class="aspect-square w-full rounded-none text-xs tabular-nums flex items-center justify-center transition-colors cursor-pointer ' +
+              cls +
+              '">' +
+              d +
+              '</button>';
+          }
+          grid.innerHTML = html;
+
+          var selWrap = document.getElementById('albero-selected-event-wrap');
+          var selText = document.getElementById('albero-selected-event-text');
+          if (alberoData.selectedDay !== null && eventsByDay[alberoData.selectedDay]) {
+            selText.textContent = eventsByDay[alberoData.selectedDay].title;
+            selWrap.classList.remove('hidden');
+          } else {
+            selWrap.classList.add('hidden');
+          }
+
+          var dayBtns = grid.querySelectorAll('button[data-cal-day]');
+          for (var j = 0; j < dayBtns.length; j++) {
+            dayBtns[j].addEventListener('click', function () {
+              var dayVal = Number(this.getAttribute('data-cal-day'));
+              if (eventsByDay[dayVal]) {
+                alberoData.selectedDay = alberoData.selectedDay === dayVal ? null : dayVal;
+              } else {
+                alberoData.selectedDay = null;
+              }
+              renderAlberoPromemoria();
+            });
+          }
+        }
+
+        function renderAlberoCalendario() {
+          var sorted = alberoData.markedEvents.slice().sort(function (a, b) {
+            return a.month !== b.month ? a.month - b.month : a.day - b.day;
+          });
+          var groups = [];
+          for (var i = 0; i < sorted.length; i++) {
+            var ev = sorted[i];
+            var last = groups[groups.length - 1];
+            if (last && last.month === ev.month) last.events.push(ev);
+            else groups.push({ month: ev.month, events: [ev] });
+          }
+
+          var container = document.getElementById('screen-albero_calendario');
+          var html = '';
+          for (var g = 0; g < groups.length; g++) {
+            var group = groups[g];
+            html +=
+              '<div class="w-full space-y-3 ' +
+              (g > 0 ? 'pt-6 border-t border-black' : '') +
+              '">' +
+              '<h2 class="w-full text-left text-sm font-semibold text-black">' +
+              escapeHtml(MONTH_NAMES[group.month - 1] || '') +
+              '</h2><div class="w-full space-y-3">';
+            for (var k = 0; k < group.events.length; k++) {
+              var entry = group.events[k];
+              html +=
+                '<button type="button" data-edit-ev="' +
+                escapeHtml(entry.id) +
+                '" class="w-full py-1 flex items-center gap-3 text-left transition-opacity hover:opacity-70 active:opacity-50 cursor-pointer">' +
+                '<span class="w-9 h-9 shrink-0 rounded-md border border-black bg-white flex items-center justify-center text-lg font-bold leading-none text-black tabular-nums">' +
+                entry.day +
+                '</span>' +
+                '<span class="text-sm font-normal text-black truncate">' +
+                escapeHtml(entry.title) +
+                '</span></button>';
+            }
+            html += '</div></div>';
+          }
+          container.innerHTML = html;
+
+          var evBtns = container.querySelectorAll('button[data-edit-ev]');
+          for (var b = 0; b < evBtns.length; b++) {
+            evBtns[b].addEventListener('click', function () {
+              var id = this.getAttribute('data-edit-ev');
+              for (var m = 0; m < alberoData.markedEvents.length; m++) {
+                if (alberoData.markedEvents[m].id === id) {
+                  var ev = alberoData.markedEvents[m];
+                  alberoData.editingEventId = ev.id;
+                  document.getElementById('albero-edit-title').value = ev.title;
+                  document.getElementById('albero-edit-date').value = ev.dateIso;
+                  nav.push('albero_modificare');
+                  break;
+                }
+              }
+            });
+          }
+        }
+
+        (function setupAlberoScreenEvents() {
+          document.getElementById('btn-albero-promemoria').addEventListener('click', function () {
+            nav.push('albero_promemoria');
+          });
+          function resetAlberoCreareForm() {
+            document.getElementById('albero-input-name').value = '';
+            document.getElementById('albero-input-role').value = '';
+            document.getElementById('albero-input-birthyear').value = '';
+            alberoData.photoSelected = false;
+            alberoData.attachmentsSelected = false;
+            document.getElementById('albero-photo-badge').classList.add('hidden');
+            var attBtn = document.getElementById('albero-btn-attachments');
+            attBtn.setAttribute('aria-pressed', 'false');
+            attBtn.classList.remove('bg-neutral-100');
+            attBtn.classList.add('bg-white');
+          }
+          document.getElementById('btn-albero-aggiungi-parente').addEventListener('click', function () {
+            resetAlberoCreareForm();
+            nav.push('albero_creare');
+          });
+          document.getElementById('albero-btn-photo').addEventListener('click', function () {
+            alberoData.photoSelected = !alberoData.photoSelected;
+            document.getElementById('albero-photo-badge').classList.toggle('hidden', !alberoData.photoSelected);
+          });
+          document.getElementById('albero-btn-attachments').addEventListener('click', function () {
+            alberoData.attachmentsSelected = !alberoData.attachmentsSelected;
+            this.setAttribute('aria-pressed', String(alberoData.attachmentsSelected));
+            this.classList.toggle('bg-neutral-100', alberoData.attachmentsSelected);
+            this.classList.toggle('bg-white', !alberoData.attachmentsSelected);
+          });
+          document.getElementById('albero-creare-confirm').addEventListener('click', function () {
+            showConfirmationPopup('Salvataggio riuscito', function () {
+              resetAlberoCreareForm();
+              nav.resetToRoot();
+            });
+          });
+          document.getElementById('btn-albero-calendario').addEventListener('click', function () {
+            nav.push('albero_calendario');
+          });
+          document.getElementById('btn-albero-aggiungi-date').addEventListener('click', function () {
+            document.getElementById('albero-add-event-title').value = 'Compleanno nonna Maria';
+            nav.push('albero_aggiungere');
+          });
+
+          var dIn = document.getElementById('picker-day-input');
+          var mIn = document.getElementById('picker-month-input');
+          var yIn = document.getElementById('picker-year-input');
+
+          document.getElementById('picker-day-inc').addEventListener('click', function () {
+            var cur = Math.min(31, Math.max(1, Number(dIn.value) || 1));
+            dIn.value = String((cur % 31) + 1).padStart(2, '0');
+          });
+          document.getElementById('picker-day-dec').addEventListener('click', function () {
+            var cur = Math.min(31, Math.max(1, Number(dIn.value) || 1));
+            dIn.value = String(((cur - 2 + 31) % 31) + 1).padStart(2, '0');
+          });
+          document.getElementById('picker-month-inc').addEventListener('click', function () {
+            var cur = Math.min(12, Math.max(1, Number(mIn.value) || 1));
+            mIn.value = String((cur % 12) + 1).padStart(2, '0');
+          });
+          document.getElementById('picker-month-dec').addEventListener('click', function () {
+            var cur = Math.min(12, Math.max(1, Number(mIn.value) || 1));
+            mIn.value = String(((cur - 2 + 12) % 12) + 1).padStart(2, '0');
+          });
+          document.getElementById('picker-year-inc').addEventListener('click', function () {
+            var cur = Number(yIn.value) || 2026;
+            yIn.value = String(Math.min(9999, cur + 1)).padStart(4, '0');
+          });
+          document.getElementById('picker-year-dec').addEventListener('click', function () {
+            var cur = Number(yIn.value) || 2026;
+            yIn.value = String(Math.max(1, cur - 1)).padStart(4, '0');
+          });
+
+          document.getElementById('albero-btn-save-event').addEventListener('click', function () {
+            var t = document.getElementById('albero-add-event-title').value.trim();
+            if (t) {
+              var dayNum = Math.min(31, Math.max(1, Number(dIn.value) || 1));
+              var monthNum = Math.min(12, Math.max(1, Number(mIn.value) || 1));
+              var rawY = yIn.value.trim() || '2026';
+              var fullY = rawY.length <= 2 ? '20' + rawY.padStart(2, '0') : rawY.padStart(4, '0');
+              alberoData.markedEvents.push({
+                id: 'ev-' + Date.now(),
+                day: dayNum,
+                month: monthNum,
+                dateIso: fullY + '-' + String(monthNum).padStart(2, '0') + '-' + String(dayNum).padStart(2, '0'),
+                title: t,
+              });
+            }
+            showConfirmationPopup('Salvataggio riuscito', function () {
+              nav.popTo('albero_promemoria');
+            });
+          });
+
+          document.getElementById('albero-btn-save-edit').addEventListener('click', function () {
+            if (alberoData.editingEventId) {
+              var newTitle = document.getElementById('albero-edit-title').value.trim();
+              var newDate = document.getElementById('albero-edit-date').value;
+              var parts = newDate.split('-');
+              var nextMonth = Number(parts[1]);
+              var nextDay = Number(parts[2]);
+              for (var i = 0; i < alberoData.markedEvents.length; i++) {
+                var ev = alberoData.markedEvents[i];
+                if (ev.id === alberoData.editingEventId) {
+                  ev.title = newTitle || ev.title;
+                  ev.dateIso = newDate || ev.dateIso;
+                  if (nextMonth >= 1 && nextMonth <= 12) ev.month = nextMonth;
+                  if (nextDay >= 1 && nextDay <= 31) ev.day = nextDay;
+                  break;
+                }
+              }
+            }
+            showConfirmationPopup('Salvataggio riuscito', function () {
+              nav.resetToRoot();
+            });
+          });
+        })();
+
+        // ============================================================
+        // REUSABLE BOUNDED 3D ALARM WHEEL CONTROLLER
+        // ============================================================
+        function createWheelController(config) {
+          var state = {
+            pos: config.initialPos,
+            dragging: false,
+            pointerActive: false,
+            startY: 0,
+            startPos: config.initialPos,
+            dragDist: 0,
+            settleTimer: null,
+          };
+          function clamp(v) {
+            return Math.max(0, Math.min(config.items.length - 1, v));
+          }
+          function updateStylesOnly() {
+            var centerIndex = Math.round(state.pos);
+            var btns = config.itemsContainer.querySelectorAll('button[data-wheel-idx]');
+            for (var i = 0; i < btns.length; i++) {
+              var rel = i - state.pos;
+              var absRel = Math.abs(rel);
+              var isCenter = i === centerIndex && absRel < 0.35;
+              var angleDeg = rel * config.angleStep;
+              var rad = (angleDeg * Math.PI) / 180;
+              var translateY = Math.sin(rad) * config.radius;
+              var scale = Math.max(config.minScale, 1 - absRel * config.scaleStep);
+              var opacity =
+                absRel >= 2.5
+                  ? 0
+                  : Math.max(0.28, 1 - Math.pow(absRel / 2.35, 0.9) * 0.72);
+
+              btns[i].style.transform =
+                'translate3d(0, ' + translateY + 'px, 0) rotateX(' + -angleDeg + 'deg) scale(' + scale + ')';
+              btns[i].style.opacity = String(opacity);
+              btns[i].style.transition = state.dragging
+                ? 'none'
+                : 'transform 220ms cubic-bezier(0.22, 1, 0.36, 1), opacity 220ms ease-out';
+              btns[i].setAttribute('aria-selected', String(isCenter));
+              btns[i].className = config.itemClassFn(isCenter);
+            }
+          }
+          function render() {
+            var html = '';
+            for (var i = 0; i < config.items.length; i++) {
+              html +=
+                '<button type="button" role="option" data-wheel-idx="' +
+                i +
+                '">' +
+                escapeHtml(config.items[i].label) +
+                '</button>';
+            }
+            config.itemsContainer.innerHTML = html;
+            updateStylesOnly();
+            var btns = config.itemsContainer.querySelectorAll('button[data-wheel-idx]');
+            for (var j = 0; j < btns.length; j++) {
+              btns[j].addEventListener('click', function () {
+                if (state.dragDist >= 6) return;
+                var idx = Number(this.getAttribute('data-wheel-idx'));
+                var centerIndex = Math.round(state.pos);
+                var isCenter = idx === centerIndex && Math.abs(idx - state.pos) < 0.35;
+                if (isCenter || config.alwaysCenterOnly) {
+                  state.dragging = false;
+                  state.pos = idx;
+                  updateStylesOnly();
+                  if (isCenter && config.onCenterClick) config.onCenterClick(config.items[idx], idx);
+                } else {
+                  state.dragging = false;
+                  state.pos = idx;
+                  updateStylesOnly();
+                }
+              });
+            }
+          }
+
+          config.wheelEl.addEventListener(
+            'wheel',
+            function (e) {
+              e.preventDefault();
+              state.dragging = true;
+              state.pos = clamp(state.pos + e.deltaY / config.wheelDivisor);
+              updateStylesOnly();
+              if (state.settleTimer) clearTimeout(state.settleTimer);
+              state.settleTimer = setTimeout(function () {
+                state.dragging = false;
+                state.pos = clamp(Math.round(state.pos));
+                updateStylesOnly();
+                if (config.onSettle) config.onSettle(state.pos);
+              }, 140);
+            },
+            { passive: false }
+          );
+
+          config.wheelEl.addEventListener('pointerdown', function (e) {
+            state.pointerActive = true;
+            state.startY = e.clientY;
+            state.startPos = state.pos;
+            state.dragDist = 0;
+            state.dragging = true;
+          });
+          config.wheelEl.addEventListener('pointermove', function (e) {
+            if (!state.pointerActive) return;
+            var dy = e.clientY - state.startY;
+            state.dragDist = Math.max(state.dragDist, Math.abs(dy));
+            if (state.dragDist >= 6) {
+              try {
+                if (!config.wheelEl.hasPointerCapture(e.pointerId))
+                  config.wheelEl.setPointerCapture(e.pointerId);
+              } catch (_) {}
+              state.pos = clamp(state.startPos - dy / config.dragDivisor);
+              updateStylesOnly();
+            }
+          });
+          function endWheelDrag(e) {
+            if (!state.pointerActive) return;
+            state.pointerActive = false;
+            state.dragging = false;
+            try {
+              if (config.wheelEl.hasPointerCapture(e.pointerId))
+                config.wheelEl.releasePointerCapture(e.pointerId);
+            } catch (_) {}
+            state.pos = clamp(Math.round(state.pos));
+            updateStylesOnly();
+            if (config.onSettle) config.onSettle(state.pos);
+          }
+          config.wheelEl.addEventListener('pointerup', endWheelDrag);
+          config.wheelEl.addEventListener('pointercancel', endWheelDrag);
+
+          return { render: render, getPos: function () { return Math.round(state.pos); } };
+        }
+
+        // ============================================================
+        // TAB 3: ARCHIVIO
+        // ============================================================
+        var ARCHIVIO_ITEMS = [
+          { id: 'recap', label: 'Recap', screen: 'archivio_recap' },
+          { id: 'ricordi', label: 'Ricordi', screen: 'archivio_vecchie_foto' },
+          { id: 'ricettario', label: 'Ricettario', screen: 'archivio_ricettario' },
+          { id: 'capsula', label: 'Capsula del tempo', screen: 'archivio_capsula' },
+        ];
+        var archivioWheelCtrl = createWheelController({
+          wheelEl: document.getElementById('archivio-wheel'),
+          itemsContainer: document.getElementById('archivio-wheel-items'),
+          items: ARCHIVIO_ITEMS,
+          initialPos: 1,
+          angleStep: 28,
+          radius: 136,
+          minScale: 0.55,
+          scaleStep: 0.22,
+          wheelDivisor: 90,
+          dragDivisor: 58,
+          itemClassFn: function (isCenter) {
+            return (
+              'absolute left-1/2 -translate-x-1/2 w-3/4 h-[62px] flex items-center justify-center rounded-none bg-transparent text-black focus-visible:outline-2 focus-visible:outline-black cursor-pointer ' +
+              (isCenter ? 'text-2xl font-semibold tracking-tight' : 'text-xl font-normal')
+            );
+          },
+          onCenterClick: function (item) {
+            if (item.id === 'recap') {
+              showToast('Qui potrai vedere e scaricare il recap.');
+            } else {
+              nav.push(item.screen);
+            }
+          },
+        });
+        function renderArchivioWheel() {
+          archivioWheelCtrl.render();
+        }
+
+        // Ricordi Month Wheel + 9x10 Grid + Dynamic Date Carousel
+        var RICORDI_MONTHS = [
+          { id: 'nov', label: '2016 - Novembre' },
+          { id: 'dic', label: '2016 - Dicembre' },
+          { id: 'feb', label: '2017 - Febbraio' },
+        ];
+        var ITALIAN_MONTHS = [
+          'gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno',
+          'luglio', 'agosto', 'settembre', 'ottobre', 'novembre', 'dicembre',
+        ];
+        var RICORDI_BASE_DATES = [
+          { year: 2016, monthIndex: 10, day: 15 },
+          { year: 2016, monthIndex: 11, day: 15 },
+          { year: 2017, monthIndex: 1, day: 15 },
+        ];
+        var MEMORY_DAY_DELTAS = [1, 2, 2, 1, 3];
+
+        function getStepDayOffset(step) {
+          if (step === 0) return 0;
+          var total = 0;
+          var count = Math.abs(step);
+          for (var i = 0; i < count; i++) {
+            total += MEMORY_DAY_DELTAS[i % MEMORY_DAY_DELTAS.length];
+          }
+          return step > 0 ? total : -total;
+        }
+
+        function getMemoryDateForStep(baseMonthIdx, step) {
+          var base = RICORDI_BASE_DATES[baseMonthIdx] || RICORDI_BASE_DATES[0];
+          var d = new Date(base.year, base.monthIndex, base.day + getStepDayOffset(step));
+          return {
+            label: d.getDate() + ' ' + ITALIAN_MONTHS[d.getMonth()] + ' ' + d.getFullYear(),
+            year: d.getFullYear(),
+          };
+        }
+
+        var ricordoState = {
+          baseMonthIndex: 0,
+          step: 0,
+          dragX: 0,
+          isDragging: false,
+          activePointer: false,
+          startX: 0,
+          startTime: 0,
+          dragDist: 0,
+        };
+
+        var ricordiMonthCtrl = createWheelController({
+          wheelEl: document.getElementById('ricordi-month-wheel'),
+          itemsContainer: document.getElementById('ricordi-month-items'),
+          items: RICORDI_MONTHS,
+          initialPos: 0,
+          angleStep: 24,
+          radius: 82,
+          minScale: 0.62,
+          scaleStep: 0.2,
+          wheelDivisor: 80,
+          dragDivisor: 48,
+          alwaysCenterOnly: true,
+          itemClassFn: function (isCenter) {
+            return (
+              'absolute left-1/2 -translate-x-1/2 w-3/4 h-[40px] flex items-center justify-center rounded-none bg-transparent text-black focus-visible:outline-2 focus-visible:outline-black cursor-pointer ' +
+              (isCenter ? 'text-lg font-semibold tracking-tight' : 'text-base font-normal')
+            );
+          },
+        });
+
+        function renderRicordiMonthScreen() {
+          ricordiMonthCtrl.render();
+          var grid = document.getElementById('ricordi-photo-grid');
+          var html = '';
+          for (var i = 0; i < 90; i++) {
+            html +=
+              '<button type="button" data-ricordo-cell="' +
+              i +
+              '" aria-label="Apri ricordo ' +
+              (i + 1) +
+              '" class="relative aspect-square w-full rounded-none border border-black bg-white hover:bg-neutral-50 active:bg-neutral-100 overflow-hidden select-none focus-visible:outline-2 focus-visible:outline-black cursor-pointer">' +
+              xPlaceholderSvg() +
+              '</button>';
+          }
+          grid.innerHTML = html;
+
+          var cells = grid.querySelectorAll('button[data-ricordo-cell]');
+          for (var j = 0; j < cells.length; j++) {
+            cells[j].addEventListener('click', function () {
+              ricordoState.baseMonthIndex = ricordiMonthCtrl.getPos();
+              ricordoState.step = 0;
+              ricordoState.dragX = 0;
+              nav.push('archivio_ricordo_dettaglio');
+            });
+          }
+        }
+
+        function renderRicordoDettaglio() {
+          var currentDate = getMemoryDateForStep(ricordoState.baseMonthIndex, ricordoState.step);
+          document.getElementById('ricordo-detail-date').textContent = currentDate.label;
+          document.getElementById('ricordo-soundtrack-year').textContent =
+            'Colonna sonora ' + currentDate.year;
+          document.getElementById('ricordo-comments-label').textContent =
+            'Vedi tutti i commenti del ' + currentDate.year;
+
+          var carousel = document.getElementById('ricordo-detail-carousel');
+          var stride = 280;
+          var slots = [ricordoState.step - 1, ricordoState.step, ricordoState.step + 1];
+          var html = '';
+          for (var i = 0; i < slots.length; i++) {
+            var s = slots[i];
+            var slotDate = getMemoryDateForStep(ricordoState.baseMonthIndex, s);
+            var rel = s - ricordoState.step + ricordoState.dragX / stride;
+            var x = rel * stride;
+            var isCenter = s === ricordoState.step;
+            html +=
+              '<button type="button" data-ricordo-slot="' +
+              s +
+              '" aria-label="Fotografia del ' +
+              escapeHtml(slotDate.label) +
+              '" style="transform: translate3d(' +
+              x +
+              'px, 0, 0); transition: ' +
+              (ricordoState.isDragging ? 'none' : 'transform 280ms cubic-bezier(0.22, 1, 0.36, 1)') +
+              ';" class="absolute w-[264px] h-[240px] rounded-none border border-black bg-white p-0 overflow-hidden focus-visible:outline-2 focus-visible:outline-black cursor-pointer ' +
+              (isCenter ? 'z-20' : 'z-10') +
+              '"><div class="relative w-full h-full bg-white overflow-hidden select-none">' +
+              xPlaceholderSvg() +
+              '</div></button>';
+          }
+          carousel.innerHTML = html;
+
+          var btns = carousel.querySelectorAll('button[data-ricordo-slot]');
+          for (var j = 0; j < btns.length; j++) {
+            btns[j].addEventListener('click', function () {
+              if (ricordoState.dragDist >= 8) return;
+              var slotVal = Number(this.getAttribute('data-ricordo-slot'));
+              if (slotVal !== ricordoState.step) {
+                ricordoState.step = slotVal;
+                renderRicordoDettaglio();
+              }
+            });
+          }
+        }
+
+        (function setupRicordoDetailEvents() {
+          var carousel = document.getElementById('ricordo-detail-carousel');
+          carousel.addEventListener('pointerdown', function (e) {
+            ricordoState.activePointer = true;
+            ricordoState.startX = e.clientX;
+            ricordoState.startTime = Date.now();
+            ricordoState.dragDist = 0;
+            ricordoState.isDragging = true;
+          });
+          carousel.addEventListener('pointermove', function (e) {
+            if (!ricordoState.activePointer) return;
+            var dx = e.clientX - ricordoState.startX;
+            ricordoState.dragDist = Math.max(ricordoState.dragDist, Math.abs(dx));
+            if (ricordoState.dragDist >= 8) {
+              try {
+                if (!carousel.hasPointerCapture(e.pointerId)) carousel.setPointerCapture(e.pointerId);
+              } catch (_) {}
+              ricordoState.dragX = dx;
+              var stride = 280;
+              var btns = carousel.querySelectorAll('button[data-ricordo-slot]');
+              for (var i = 0; i < btns.length; i++) {
+                var s = Number(btns[i].getAttribute('data-ricordo-slot'));
+                var x = (s - ricordoState.step + dx / stride) * stride;
+                btns[i].style.transition = 'none';
+                btns[i].style.transform = 'translate3d(' + x + 'px, 0, 0)';
+              }
+            }
+          });
+          function endRicordoDrag(e) {
+            if (!ricordoState.activePointer) return;
+            ricordoState.activePointer = false;
+            var elapsed = Math.max(16, Date.now() - ricordoState.startTime);
+            ricordoState.isDragging = false;
+            try {
+              if (carousel.hasPointerCapture(e.pointerId)) carousel.releasePointerCapture(e.pointerId);
+            } catch (_) {}
+            var moved = Math.abs(ricordoState.dragX);
+            var velocity = moved / elapsed;
+            if (moved >= 44 || (moved >= 18 && velocity >= 0.35)) {
+              ricordoState.step += ricordoState.dragX < 0 ? 1 : -1;
+            }
+            ricordoState.dragX = 0;
+            renderRicordoDettaglio();
+          }
+          carousel.addEventListener('pointerup', endRicordoDrag);
+          carousel.addEventListener('pointercancel', endRicordoDrag);
+
+          document.getElementById('ricordo-btn-soundtrack').addEventListener('click', function () {
+            showToast('Qui potrai scegliere la colonna sonora.');
+          });
+          document.getElementById('ricordo-btn-comments').addEventListener('click', function () {
+            showToast('Qui potrai vedere e aggiungere commenti.');
+          });
+        })();
+
+        // Capsula del Tempo
+        var CAPSULE_CARDS = [
+          { id: 'cap-1', icon: 'check', title: 'Ricordi come ci sentivamo oggi?', subtitle: 'Aprire il maggio del 2018', target: 'apri' },
+          { id: 'cap-2', icon: 'check', title: 'Una voce del passato', subtitle: 'Aprire agosto del 2024', target: 'apri' },
+          { id: 'cap-3', icon: 'empty', title: 'Promesse fatte a me stessa', subtitle: 'Aprire ottobre del 2026', target: 'apri' },
+          { id: 'cap-4', icon: 'lock', title: 'Il nostro modo di dire ciao', subtitle: 'Aprire marzo del 2027', target: 'apri' },
+          { id: 'cap-5', icon: 'mail', title: 'Messaggio per futuro', subtitle: '', target: 'scrivi' },
+        ];
+
+        function renderCapsulaGrid() {
+          var grid = document.getElementById('capsula-cards-grid');
+          var html = '';
+          for (var i = 0; i < CAPSULE_CARDS.length; i++) {
+            var c = CAPSULE_CARDS[i];
+            var iconInner = '';
+            if (c.icon === 'check') {
+              iconInner = '<svg class="w-5 h-5 text-black" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>';
+            } else if (c.icon === 'lock') {
+              iconInner = '<svg class="w-5 h-5 text-black" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>';
+            } else if (c.icon === 'mail') {
+              iconInner = '<svg class="w-5 h-5 text-black" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>';
+            }
+            html +=
+              '<button type="button" data-cap-target="' +
+              c.target +
+              '" class="relative w-full h-[168px] rounded-[20px] border border-black bg-white px-3 pt-4 pb-3 flex flex-col items-center justify-start text-center transition-colors hover:bg-neutral-100 active:bg-neutral-200 cursor-pointer">' +
+              '<svg class="absolute top-3 right-3 w-4 h-4 text-black shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>' +
+              '<div class="w-11 h-11 rounded-full border border-black bg-white flex items-center justify-center shrink-0 mb-2.5">' +
+              iconInner +
+              '</div>' +
+              '<span class="text-xs font-semibold text-black leading-snug">' +
+              escapeHtml(c.title) +
+              '</span>' +
+              (c.subtitle
+                ? '<span class="text-[11px] font-normal text-neutral-600 leading-tight mt-1">' +
+                  escapeHtml(c.subtitle) +
+                  '</span>'
+                : '') +
+              '</button>';
+          }
+          grid.innerHTML = html;
+
+          var btns = grid.querySelectorAll('button[data-cap-target]');
+          for (var j = 0; j < btns.length; j++) {
+            btns[j].addEventListener('click', function () {
+              if (this.getAttribute('data-cap-target') === 'apri') {
+                showToast('Qui potrai aprire e leggere o ascoltare il messaggio.');
+              } else {
+                capsulaScriviState.day = null;
+                capsulaScriviState.month = null;
+                capsulaScriviState.year = null;
+                capsulaScriviState.mode = 'voice';
+                capsulaScriviState.audio = false;
+                capsulaScriviState.dragX = 0;
+                document.getElementById('capsula-text-input').value = '';
+                nav.push('archivio_capsula_scrivi');
+              }
+            });
+          }
+        }
+
+        var capsulaScriviState = {
+          day: null,
+          month: null,
+          year: null,
+          mode: 'voice',
+          audio: false,
+          dragX: 0,
+          dragging: false,
+          startX: null,
+          dragDist: 0,
+        };
+
+        function stepDateVal(cur, min, max, delta, def) {
+          if (cur === null) return def;
+          var range = max - min + 1;
+          return min + (((cur - min + delta) % range) + range) % range;
+        }
+
+        function renderCapsulaScrivi() {
+          document.getElementById('cap-day-display').textContent =
+            capsulaScriviState.day === null ? 'gg' : String(capsulaScriviState.day).padStart(2, '0');
+          document.getElementById('cap-month-display').textContent =
+            capsulaScriviState.month === null ? 'mm' : String(capsulaScriviState.month).padStart(2, '0');
+          document.getElementById('cap-year-display').textContent =
+            capsulaScriviState.year === null ? 'aa' : String(capsulaScriviState.year).padStart(2, '0');
+
+          var modeOffset = (capsulaScriviState.mode === 'text' ? 1 : 0) * 96 + capsulaScriviState.dragX;
+          var btnText = document.getElementById('capsula-btn-text');
+          var glyph = document.getElementById('capsula-btn-text-glyph');
+          var btnVoice = document.getElementById('capsula-btn-voice');
+          var voiceIcon = document.getElementById('capsula-btn-voice-icon');
+
+          btnText.style.transform = 'translate3d(' + (-96 + modeOffset) + 'px, 0, 0)';
+          btnText.style.transition = capsulaScriviState.dragging ? 'none' : 'transform 260ms cubic-bezier(0.22, 1, 0.36, 1)';
+          btnText.setAttribute('aria-checked', String(capsulaScriviState.mode === 'text'));
+          btnText.className =
+            'absolute rounded-full flex items-center justify-center cursor-pointer focus-visible:outline-2 focus-visible:outline-black ' +
+            (capsulaScriviState.mode === 'text'
+              ? 'w-16 h-16 bg-black text-white border border-black'
+              : 'w-11 h-11 bg-white text-black border border-black hover:bg-neutral-100');
+          glyph.className = 'italic font-serif leading-none ' + (capsulaScriviState.mode === 'text' ? 'text-2xl' : 'text-lg');
+
+          btnVoice.style.transform = 'translate3d(' + modeOffset + 'px, 0, 0)';
+          btnVoice.style.transition = capsulaScriviState.dragging ? 'none' : 'transform 260ms cubic-bezier(0.22, 1, 0.36, 1)';
+          btnVoice.setAttribute('aria-checked', String(capsulaScriviState.mode === 'voice'));
+          btnVoice.className =
+            'absolute rounded-full flex items-center justify-center cursor-pointer focus-visible:outline-2 focus-visible:outline-black ' +
+            (capsulaScriviState.mode === 'voice'
+              ? 'w-16 h-16 bg-black text-white border border-black' +
+                (capsulaScriviState.audio ? ' ring-2 ring-black ring-offset-2' : '')
+              : 'w-11 h-11 bg-white text-black border border-black hover:bg-neutral-100');
+          voiceIcon.setAttribute('class', capsulaScriviState.mode === 'voice' ? 'w-7 h-7' : 'w-5 h-5');
+        }
+
+        (function setupCapsulaScriviEvents() {
+          document.getElementById('cap-day-inc').addEventListener('click', function () {
+            capsulaScriviState.day = stepDateVal(capsulaScriviState.day, 1, 31, 1, 1);
+            renderCapsulaScrivi();
+          });
+          document.getElementById('cap-day-dec').addEventListener('click', function () {
+            capsulaScriviState.day = stepDateVal(capsulaScriviState.day, 1, 31, -1, 31);
+            renderCapsulaScrivi();
+          });
+          document.getElementById('cap-month-inc').addEventListener('click', function () {
+            capsulaScriviState.month = stepDateVal(capsulaScriviState.month, 1, 12, 1, 1);
+            renderCapsulaScrivi();
+          });
+          document.getElementById('cap-month-dec').addEventListener('click', function () {
+            capsulaScriviState.month = stepDateVal(capsulaScriviState.month, 1, 12, -1, 12);
+            renderCapsulaScrivi();
+          });
+          document.getElementById('cap-year-inc').addEventListener('click', function () {
+            capsulaScriviState.year = stepDateVal(capsulaScriviState.year, 26, 99, 1, 27);
+            renderCapsulaScrivi();
+          });
+          document.getElementById('cap-year-dec').addEventListener('click', function () {
+            capsulaScriviState.year = stepDateVal(capsulaScriviState.year, 26, 99, -1, 26);
+            renderCapsulaScrivi();
+          });
+
+          var modeSel = document.getElementById('capsula-mode-selector');
+          modeSel.addEventListener('pointerdown', function (e) {
+            capsulaScriviState.startX = e.clientX;
+            capsulaScriviState.dragDist = 0;
+            capsulaScriviState.dragging = true;
+          });
+          modeSel.addEventListener('pointermove', function (e) {
+            if (capsulaScriviState.startX === null) return;
+            var dx = e.clientX - capsulaScriviState.startX;
+            capsulaScriviState.dragDist = Math.max(capsulaScriviState.dragDist, Math.abs(dx));
+            if (capsulaScriviState.dragDist >= 6) {
+              try {
+                if (!modeSel.hasPointerCapture(e.pointerId)) modeSel.setPointerCapture(e.pointerId);
+              } catch (_) {}
+              capsulaScriviState.dragX = Math.max(-110, Math.min(110, dx));
+              renderCapsulaScrivi();
+            }
+          });
+          function endCapModeDrag(e) {
+            if (capsulaScriviState.startX === null) return;
+            capsulaScriviState.startX = null;
+            capsulaScriviState.dragging = false;
+            try {
+              if (modeSel.hasPointerCapture(e.pointerId)) modeSel.releasePointerCapture(e.pointerId);
+            } catch (_) {}
+            if (capsulaScriviState.mode === 'voice' && capsulaScriviState.dragX > 28) {
+              capsulaScriviState.mode = 'text';
+            } else if (capsulaScriviState.mode === 'text' && capsulaScriviState.dragX < -28) {
+              capsulaScriviState.mode = 'voice';
+            }
+            capsulaScriviState.dragX = 0;
+            renderCapsulaScrivi();
+          }
+          modeSel.addEventListener('pointerup', endCapModeDrag);
+          modeSel.addEventListener('pointercancel', endCapModeDrag);
+
+          document.getElementById('capsula-btn-text').addEventListener('click', function () {
+            if (capsulaScriviState.dragDist >= 6) return;
+            if (capsulaScriviState.mode !== 'text') {
+              capsulaScriviState.mode = 'text';
+              renderCapsulaScrivi();
+            } else {
+              document.getElementById('capsula-text-modal').classList.remove('hidden');
+            }
+          });
+          document.getElementById('capsula-btn-voice').addEventListener('click', function () {
+            if (capsulaScriviState.dragDist >= 6) return;
+            if (capsulaScriviState.mode !== 'voice') {
+              capsulaScriviState.mode = 'voice';
+            } else {
+              capsulaScriviState.audio = !capsulaScriviState.audio;
+            }
+            renderCapsulaScrivi();
+          });
+
+          document.getElementById('capsula-text-modal').addEventListener('click', function () {
+            this.classList.add('hidden');
+          });
+          document.getElementById('capsula-text-modal-card').addEventListener('click', function (e) {
+            e.stopPropagation();
+          });
+          document.getElementById('capsula-text-save').addEventListener('click', function () {
+            document.getElementById('capsula-text-modal').classList.add('hidden');
+          });
+
+          document.getElementById('capsula-btn-confirm').addEventListener('click', function () {
+            showConfirmationPopup('Salvataggio riuscito', function () {
+              nav.popTo('archivio_capsula');
+            });
+          });
+        })();
+
+        // Ricettario
+        var RECIPES = [
+          'Casoncelli alla bergamasca',
+          'Sagne e fagioli',
+          'Cassoeula',
+          'Struffoli',
+          "Olive all'ascolana",
+        ];
+
+        function renderRicettarioGrid() {
+          var grid = document.getElementById('ricettario-grid');
+          var html = '';
+          for (var i = 0; i < RECIPES.length; i++) {
+            html +=
+              '<button type="button" data-recipe-card="' +
+              i +
+              '" class="w-full h-[158px] rounded-[20px] border border-black bg-white p-2.5 flex flex-col justify-between gap-2 text-left transition-colors hover:bg-neutral-100 active:bg-neutral-200 cursor-pointer">' +
+              '<div class="relative rounded-xl border border-black bg-white overflow-hidden select-none w-full flex-1 min-h-0">' +
+              xPlaceholderSvg() +
+              '</div>' +
+              '<div class="w-full flex items-center justify-between gap-1 px-0.5 shrink-0">' +
+              '<span class="text-xs font-medium text-black leading-tight line-clamp-2">' +
+              escapeHtml(RECIPES[i]) +
+              '</span>' +
+              '<svg class="w-4 h-4 text-black shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>' +
+              '</div></button>';
+          }
+          html +=
+            '<button id="btn-ricettario-add" type="button" aria-label="Aggiungi una nuova ricetta" class="w-full h-[158px] rounded-[20px] border border-black bg-white flex items-center justify-center transition-colors hover:bg-neutral-100 active:bg-neutral-200 cursor-pointer">' +
+            '<svg class="w-9 h-9 text-black" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg>' +
+            '</button>';
+          grid.innerHTML = html;
+
+          var btns = grid.querySelectorAll('button[data-recipe-card]');
+          for (var j = 0; j < btns.length; j++) {
+            btns[j].addEventListener('click', function () {
+              showToast('Qui potrai aprire e leggere la ricetta.');
+            });
+          }
+          document.getElementById('btn-ricettario-add').addEventListener('click', function () {
+            showToast('Qui potrai aggiungere una nuova ricetta.');
+          });
+        }
+
+        // ============================================================
+        // TAB 4: INTERATTIVITÀ
+        // ============================================================
+        var INTERATTIVITA_ACTIVITIES = [
+          { id: 'sfide', label: 'Sfide giornaliere', screen: 'interattivita_sfide_svolgere' },
+          { id: 'quiz', label: 'Quiz', screen: 'interattivita_quiz_svolgere' },
+          { id: 'vocabolario', label: 'Vocabolario', screen: 'interattivita_vocabolario' },
+          { id: 'interviste', label: 'Interviste', screen: 'interattivita_interviste' },
+        ];
+
+        var interattivitaWheelCtrl = createWheelController({
+          wheelEl: document.getElementById('interattivita-wheel'),
+          itemsContainer: document.getElementById('interattivita-wheel-items'),
+          items: INTERATTIVITA_ACTIVITIES,
+          initialPos: 1,
+          angleStep: 28,
+          radius: 136,
+          minScale: 0.55,
+          scaleStep: 0.22,
+          wheelDivisor: 90,
+          dragDivisor: 58,
+          itemClassFn: function (isCenter) {
+            return (
+              'absolute left-1/2 -translate-x-1/2 w-3/4 h-[62px] flex items-center justify-center rounded-none bg-transparent text-black focus-visible:outline-2 focus-visible:outline-black cursor-pointer ' +
+              (isCenter ? 'text-2xl font-semibold tracking-tight' : 'text-xl font-normal')
+            );
+          },
+          onCenterClick: function (activity) {
+            if (activity.id === 'sfide') {
+              showToast('Qui si faranno le sfide del giorno.');
+              return;
+            }
+            if (activity.screen === 'interattivita_quiz_svolgere') resetQuizState();
+            if (activity.screen === 'interattivita_vocabolario') resetVocabState();
+            if (activity.screen === 'interattivita_interviste') resetInterviewsState();
+            nav.push(activity.screen);
+          },
+        });
+        function renderInterattivitaWheel() {
+          interattivitaWheelCtrl.render();
+        }
+
+        // Quiz Flashcard Stack
+        var QUIZ_QUESTIONS = [
+          { id: 1, question: 'In che anno si sono sposati i nonni Giuseppe e Maria?', hasImage: true, options: ['1958', '1962', '1965'] },
+          { id: 2, question: 'Qual era il soprannome di zio Carlo da ragazzo?', hasImage: false, options: ['Il Capitano', 'Carletto', 'Il Velocista'] },
+          { id: 3, question: 'Dove è stata scattata questa foto di famiglia?', hasImage: true, options: ['Rimini', 'Lago di Garda', 'Sorrento'] },
+          { id: 4, question: 'Quale ricetta preparava sempre nonna Rosa la domenica?', hasImage: false, options: ['Lasagne al forno', 'Risotto ai funghi', 'Gnocchi fatti a mano'] },
+          { id: 5, question: 'Chi è il più piccolo tra i cugini?', hasImage: true, options: ['Tommaso', 'Emma', 'Alice'] },
+        ];
+
+        var quizState = {
+          index: 0,
+          selectedOption: null,
+          offset: { x: 0, y: 0 },
+          isDragging: false,
+          activePointer: false,
+          startX: 0,
+          startY: 0,
+          startTime: 0,
+          dragDist: 0,
+          flyTimer: null,
+        };
+
+        function resetQuizState() {
+          if (quizState.flyTimer) clearTimeout(quizState.flyTimer);
+          quizState.index = 0;
+          quizState.selectedOption = null;
+          quizState.offset = { x: 0, y: 0 };
+          quizState.isDragging = false;
+        }
+
+        function buildQuizCardBodyHtml(q, selectedIdx, interactive) {
+          var html =
+            '<div class="w-full min-h-[372px] flex flex-col justify-between gap-3.5">' +
+            '<p class="text-sm font-semibold text-black leading-snug">' +
+            escapeHtml(q.question) +
+            '</p>';
+          if (q.hasImage) {
+            html +=
+              '<div class="relative rounded-none border border-black bg-white overflow-hidden select-none w-full h-32">' +
+              xPlaceholderSvg() +
+              '</div>';
+          }
+          html += '<div class="space-y-2">';
+          for (var i = 0; i < q.options.length; i++) {
+            var isSel = selectedIdx === i;
+            html +=
+              '<button type="button" ' +
+              (interactive ? 'data-quiz-opt="' + i + '"' : 'disabled') +
+              ' class="w-full min-h-[44px] rounded-none px-3.5 py-2.5 text-left text-xs text-black transition-colors focus-visible:outline-2 focus-visible:outline-black cursor-pointer ' +
+              (isSel
+                ? 'border-2 border-black bg-neutral-200 font-semibold'
+                : interactive
+                  ? 'border border-black bg-white font-normal hover:bg-neutral-100'
+                  : 'border border-black bg-white font-normal') +
+              '">' +
+              escapeHtml(q.options[i]) +
+              '</button>';
+          }
+          html += '</div></div>';
+          return html;
+        }
+
+        function renderQuizStack() {
+          var remaining = Math.max(0, QUIZ_QUESTIONS.length - quizState.index);
+          document.getElementById('quiz-remaining-label').textContent =
+            remaining === 1 ? '1 rimasta' : remaining + ' rimaste';
+
+          var container = document.getElementById('quiz-stack-container');
+          var q1 = QUIZ_QUESTIONS[quizState.index];
+          var q2 = QUIZ_QUESTIONS[quizState.index + 1];
+          var q3 = QUIZ_QUESTIONS[quizState.index + 2];
+
+          var html = '';
+          if (q3) {
+            html +=
+              '<div id="quiz-card-3" aria-hidden="true" style="transform:translate3d(0,20px,0) scale(0.92);transition:transform 260ms cubic-bezier(0.22,1,0.36,1);" class="pointer-events-none absolute inset-x-0 top-0 rounded-none border border-black bg-white p-4 z-10">' +
+              buildQuizCardBodyHtml(q3, null, false) +
+              '</div>';
+          }
+          if (q2) {
+            html +=
+              '<div id="quiz-card-2" aria-hidden="true" style="transform:translate3d(0,10px,0) scale(0.96);transition:transform 260ms cubic-bezier(0.22,1,0.36,1);" class="pointer-events-none absolute inset-x-0 top-0 rounded-none border border-black bg-white p-4 z-20">' +
+              buildQuizCardBodyHtml(q2, null, false) +
+              '</div>';
+          }
+          if (q1) {
+            html +=
+              '<div id="quiz-card-1" style="transform:translate3d(0,0,0) rotate(0deg);transition:transform 280ms cubic-bezier(0.22,1,0.36,1);" class="relative z-30 w-full rounded-none border border-black bg-white p-4 select-none touch-none">' +
+              buildQuizCardBodyHtml(q1, quizState.selectedOption, true) +
+              '</div>';
+          }
+          container.innerHTML = html;
+
+          var optBtns = container.querySelectorAll('button[data-quiz-opt]');
+          for (var i = 0; i < optBtns.length; i++) {
+            optBtns[i].addEventListener('click', function (e) {
+              e.stopPropagation();
+              if (quizState.dragDist >= 8) return;
+              quizState.selectedOption = Number(this.getAttribute('data-quiz-opt'));
+              renderQuizStack();
+            });
+          }
+
+          var card1 = document.getElementById('quiz-card-1');
+          if (!card1) return;
+
+          card1.addEventListener('pointerdown', function (e) {
+            quizState.activePointer = true;
+            quizState.startX = e.clientX;
+            quizState.startY = e.clientY;
+            quizState.startTime = Date.now();
+            quizState.dragDist = 0;
+            quizState.isDragging = true;
+            quizState.offset = { x: 0, y: 0 };
+          });
+
+          card1.addEventListener('pointermove', function (e) {
+            if (!quizState.activePointer) return;
+            var dx = e.clientX - quizState.startX;
+            var dy = e.clientY - quizState.startY;
+            var dist = Math.hypot(dx, dy);
+            quizState.dragDist = Math.max(quizState.dragDist, dist);
+            if (dist >= 8) {
+              try {
+                if (!card1.hasPointerCapture(e.pointerId)) card1.setPointerCapture(e.pointerId);
+              } catch (_) {}
+              if (quizState.selectedOption !== null) {
+                quizState.offset = { x: dx, y: dy };
+              } else {
+                quizState.offset = { x: dx * 0.14, y: dy * 0.14 };
+              }
+              card1.style.transition = 'none';
+              card1.style.transform =
+                'translate3d(' +
+                quizState.offset.x +
+                'px, ' +
+                quizState.offset.y +
+                'px, 0) rotate(' +
+                quizState.offset.x * 0.035 +
+                'deg)';
+              var prog =
+                quizState.selectedOption !== null
+                  ? Math.min(1, Math.hypot(quizState.offset.x, quizState.offset.y) / 110)
+                  : 0;
+              var c2 = document.getElementById('quiz-card-2');
+              var c3 = document.getElementById('quiz-card-3');
+              if (c2) {
+                c2.style.transition = 'none';
+                c2.style.transform =
+                  'translate3d(0,' + 10 * (1 - prog) + 'px,0) scale(' + (0.96 + 0.04 * prog) + ')';
+              }
+              if (c3) {
+                c3.style.transition = 'none';
+                c3.style.transform =
+                  'translate3d(0,' + (20 - 10 * prog) + 'px,0) scale(' + (0.92 + 0.04 * prog) + ')';
+              }
+            }
+          });
+
+          function endQuizDrag(e) {
+            if (!quizState.activePointer) return;
+            quizState.activePointer = false;
+            var elapsed = Math.max(16, Date.now() - quizState.startTime);
+            quizState.isDragging = false;
+            try {
+              if (card1.hasPointerCapture(e.pointerId)) card1.releasePointerCapture(e.pointerId);
+            } catch (_) {}
+
+            var moved = Math.hypot(quizState.offset.x, quizState.offset.y);
+            var velocity = moved / elapsed;
+            var shouldSwipe =
+              quizState.selectedOption !== null && (moved >= 42 || (moved >= 18 && velocity >= 0.35));
+
+            if (shouldSwipe) {
+              var ux = moved > 0 ? quizState.offset.x / moved : 1;
+              var uy = moved > 0 ? quizState.offset.y / moved : 0;
+              var throwDist = 420;
+              var swipedQ = q1;
+              var swipedOpt = quizState.selectedOption;
+              var startX = quizState.offset.x;
+              var startY = quizState.offset.y;
+              var nextIdx = quizState.index + 1;
+
+              quizState.index = nextIdx;
+              quizState.selectedOption = null;
+              quizState.offset = { x: 0, y: 0 };
+              renderQuizStack();
+
+              var ghost = document.createElement('div');
+              ghost.setAttribute('aria-hidden', 'true');
+              ghost.className = 'pointer-events-none absolute inset-x-0 top-0 z-40 rounded-none border border-black bg-white p-4';
+              ghost.style.transform =
+                'translate3d(' + startX + 'px,' + startY + 'px,0) rotate(' + startX * 0.035 + 'deg)';
+              ghost.style.opacity = '1';
+              ghost.innerHTML = buildQuizCardBodyHtml(swipedQ, swipedOpt, false);
+              container.appendChild(ghost);
+
+              requestAnimationFrame(function () {
+                requestAnimationFrame(function () {
+                  ghost.style.transition =
+                    'transform 260ms cubic-bezier(0.22, 1, 0.36, 1), opacity 240ms ease-out';
+                  ghost.style.transform =
+                    'translate3d(' +
+                    ux * throwDist +
+                    'px,' +
+                    uy * throwDist +
+                    'px,0) rotate(' +
+                    ux * throwDist * 0.035 +
+                    'deg)';
+                  ghost.style.opacity = '0';
+                });
+              });
+
+              quizState.flyTimer = setTimeout(function () {
+                if (ghost.parentNode) ghost.parentNode.removeChild(ghost);
+                if (nextIdx >= QUIZ_QUESTIONS.length) {
+                  showConfirmationPopup('Completamento riuscito', function () {
+                    resetQuizState();
+                    nav.resetToRoot();
+                  });
+                }
+              }, 260);
+            } else {
+              card1.style.transition = 'transform 280ms cubic-bezier(0.22, 1, 0.36, 1)';
+              card1.style.transform = 'translate3d(0,0,0) rotate(0deg)';
+              var c2 = document.getElementById('quiz-card-2');
+              var c3 = document.getElementById('quiz-card-3');
+              if (c2) {
+                c2.style.transition = 'transform 260ms cubic-bezier(0.22, 1, 0.36, 1)';
+                c2.style.transform = 'translate3d(0,10px,0) scale(0.96)';
+              }
+              if (c3) {
+                c3.style.transition = 'transform 260ms cubic-bezier(0.22, 1, 0.36, 1)';
+                c3.style.transform = 'translate3d(0,20px,0) scale(0.92)';
+              }
+            }
+          }
+          card1.addEventListener('pointerup', endQuizDrag);
+          card1.addEventListener('pointercancel', endQuizDrag);
+        }
+
+        // Vocabolario (Memory Flip Cards)
+        var DICTIONARY_ITEMS = [
+          { frontTitle: 'Cadrega', definition: 'Sedia, nel dialetto lombardo.' },
+          { frontTitle: 'Sciura', definition: 'Signora elegante o padrona di casa.' },
+          { frontTitle: 'Magna', definition: 'Zia, termine affettuoso di famiglia.' },
+          { frontTitle: 'Ciarla', definition: 'Chiacchiera vivace tra parenti.' },
+          { frontTitle: 'Focolare', definition: 'Il camino dove si riuniva la famiglia.' },
+          { frontTitle: 'Pignatta', definition: 'Pentola di terracotta per la minestra.' },
+        ];
+        var PROVERB_ITEMS = [
+          { frontTitle: 'Chi dorme non piglia pesci', definition: 'Bisogna darsi da fare per ottenere risultati.' },
+          { frontTitle: 'Tra il dire e il fare c’è di mezzo il mare', definition: 'È più facile promettere che realizzare.' },
+          { frontTitle: 'L’abito non fa il monaco', definition: 'Non bisogna giudicare dalle apparenze.' },
+          { frontTitle: 'A caval donato non si guarda in bocca', definition: 'Accetta con gratitudine ciò che ricevi in dono.' },
+          { frontTitle: 'Chi trova un amico trova un tesoro', definition: 'L’amicizia sincera è un bene prezioso.' },
+          { frontTitle: 'Ride bene chi ride ultimo', definition: 'Conta il risultato finale, non l’inizio.' },
+        ];
+
+        function shuffleArray(arr) {
+          var copy = arr.slice();
+          for (var i = copy.length - 1; i > 0; i--) {
+            var j = Math.floor(Math.random() * (i + 1));
+            var tmp = copy[i];
+            copy[i] = copy[j];
+            copy[j] = tmp;
+          }
+          return copy;
+        }
+
+        function buildShuffledVocabCards() {
+          var dicts = shuffleArray(DICTIONARY_ITEMS).map(function (item, idx) {
+            return { id: 'dict-' + idx, category: 'Dizionario', frontTitle: item.frontTitle, definition: item.definition };
+          });
+          var provs = shuffleArray(PROVERB_ITEMS).map(function (item, idx) {
+            return { id: 'prov-' + idx, category: 'Proverbio', frontTitle: item.frontTitle, definition: item.definition };
+          });
+          var rowOrders = shuffleArray([true, true, true, false, false, false]);
+          var cards = [];
+          for (var r = 0; r < rowOrders.length; r++) {
+            if (rowOrders[r]) cards.push(dicts[r], provs[r]);
+            else cards.push(provs[r], dicts[r]);
+          }
+          return cards;
+        }
+
+        var vocabState = { cards: buildShuffledVocabCards(), flipped: {} };
+        function resetVocabState() {
+          vocabState.cards = buildShuffledVocabCards();
+          vocabState.flipped = {};
+        }
+
+        function renderVocabGrid() {
+          var grid = document.getElementById('vocab-grid');
+          var html = '';
+          for (var i = 0; i < vocabState.cards.length; i++) {
+            var c = vocabState.cards[i];
+            var flipped = Boolean(vocabState.flipped[c.id]);
+            html +=
+              '<button type="button" data-vocab-id="' +
+              c.id +
+              '" aria-pressed="' +
+              flipped +
+              '" style="perspective: 900px;" class="w-full h-[176px] rounded-xl bg-transparent text-left focus-visible:outline-2 focus-visible:outline-black cursor-pointer">' +
+              '<div data-vocab-inner="' +
+              c.id +
+              '" style="transform-style: preserve-3d; transform: rotateY(' +
+              (flipped ? '180deg' : '0deg') +
+              '); transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1);" class="relative w-full h-full">' +
+              '<div style="backface-visibility: hidden;" class="absolute inset-0 rounded-xl border border-black bg-neutral-100 flex items-center justify-center p-3 text-center">' +
+              '<span class="text-sm font-medium text-black">' +
+              escapeHtml(c.category) +
+              '</span></div>' +
+              '<div style="backface-visibility: hidden; transform: rotateY(180deg);" class="absolute inset-0 rounded-xl border border-black bg-white flex flex-col items-center justify-center p-3 text-center gap-2 overflow-hidden">' +
+              '<span class="font-bold text-black leading-tight ' +
+              (c.category === 'Proverbio' ? 'text-[15px]' : 'text-xl') +
+              '">' +
+              escapeHtml(c.frontTitle) +
+              '</span>' +
+              '<span class="text-xs font-normal text-neutral-700 leading-snug">' +
+              escapeHtml(c.definition) +
+              '</span></div></div></button>';
+          }
+          html +=
+            '<div class="w-full h-[176px] rounded-xl border border-black bg-white flex flex-col items-center justify-center p-3 text-center gap-3">' +
+            '<span class="text-sm font-medium text-black">Aggiungi</span>' +
+            '<button id="btn-vocab-add-word" type="button" aria-label="Aggiungi nuove parole" class="w-16 h-16 flex items-center justify-center rounded-xl bg-white text-black hover:bg-neutral-100 active:bg-neutral-200 cursor-pointer">' +
+            '<svg class="w-11 h-11 text-black" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg>' +
+            '</button></div>';
+          grid.innerHTML = html;
+
+          var cardsBtns = grid.querySelectorAll('button[data-vocab-id]');
+          for (var j = 0; j < cardsBtns.length; j++) {
+            cardsBtns[j].addEventListener('click', function () {
+              var id = this.getAttribute('data-vocab-id');
+              vocabState.flipped[id] = !vocabState.flipped[id];
+              var flipped = Boolean(vocabState.flipped[id]);
+              this.setAttribute('aria-pressed', String(flipped));
+              var inner = this.querySelector('[data-vocab-inner="' + id + '"]');
+              if (inner) inner.style.transform = flipped ? 'rotateY(180deg)' : 'rotateY(0deg)';
+            });
+          }
+
+          document.getElementById('btn-vocab-add-word').addEventListener('click', function () {
+            showToast('Qui potrai scrivere nuove parole.');
+          });
+        }
+
+        // Interviste Carousel
+        var PODCAST_INTERVIEWS = [
+          { id: 'int-1', title: 'I racconti di nonno Giuseppe' },
+          { id: 'int-2', title: 'L’infanzia di nonna Maria' },
+          { id: 'int-3', title: 'Le vacanze degli anni ’70' },
+          { id: 'int-4', title: 'La ricetta della domenica' },
+          { id: 'int-5', title: 'Il matrimonio del 1962' },
+        ];
+        var interviewState = {
+          step: 1,
+          dragX: 0,
+          isDragging: false,
+          playback: 'idle',
+          restartFlash: false,
+          activePointer: false,
+          startX: 0,
+          startTime: 0,
+          dragDist: 0,
+          flashTimer: null,
+        };
+        function resetInterviewsState() {
+          if (interviewState.flashTimer) clearTimeout(interviewState.flashTimer);
+          interviewState.step = 1;
+          interviewState.dragX = 0;
+          interviewState.isDragging = false;
+          interviewState.playback = 'idle';
+          interviewState.restartFlash = false;
+        }
+
+        function renderInterviewsCarousel() {
+          var carousel = document.getElementById('interviews-carousel');
+          var count = PODCAST_INTERVIEWS.length;
+          var stride = 272;
+          var slots = [
+            interviewState.step - 2,
+            interviewState.step - 1,
+            interviewState.step,
+            interviewState.step + 1,
+            interviewState.step + 2,
+          ];
+          var html = '';
+          for (var i = 0; i < slots.length; i++) {
+            var s = slots[i];
+            var idx = ((s % count) + count) % count;
+            var iv = PODCAST_INTERVIEWS[idx];
+            var rel = s - interviewState.step + interviewState.dragX / stride;
+            var absRel = Math.abs(rel);
+            var x = rel * stride;
+            var scale = Math.max(0.88, 1 - absRel * 0.08);
+            var opacity = Math.max(0.45, 1 - absRel * 0.42);
+            var isCenter = s === interviewState.step;
+
+            html +=
+              '<div data-iv-slot="' +
+              s +
+              '" style="transform: translate3d(' +
+              x +
+              'px,0,0) scale(' +
+              scale +
+              '); opacity:' +
+              opacity +
+              '; transition:' +
+              (interviewState.isDragging
+                ? 'none'
+                : 'transform 280ms cubic-bezier(0.22,1,0.36,1), opacity 280ms ease-out') +
+              ';" class="absolute w-[260px] h-[260px] aspect-square rounded-none border border-black bg-white p-4 flex flex-col items-center ' +
+              (isCenter ? 'z-20' : 'z-10 cursor-pointer') +
+              '">' +
+              '<p class="w-full text-center text-sm font-semibold text-black leading-tight truncate shrink-0">' +
+              escapeHtml(iv.title) +
+              '</p>' +
+              '<div class="relative rounded-none border border-black bg-white overflow-hidden select-none w-[118px] h-[118px] shrink-0 mt-2.5">' +
+              xPlaceholderSvg() +
+              '</div>' +
+              '<div data-iv-controls="true" class="w-full flex items-center justify-center gap-5 shrink-0 mt-auto">' +
+              '<button type="button" data-iv-action="restart" ' +
+              (isCenter ? '' : 'disabled') +
+              ' aria-label="Riavvia" class="w-10 h-10 rounded-none border border-black flex items-center justify-center text-black transition-colors cursor-pointer ' +
+              (interviewState.restartFlash && isCenter ? 'bg-neutral-200' : 'bg-white hover:bg-neutral-100') +
+              '"><svg class="w-4 h-4 text-black" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></button>' +
+              '<button type="button" data-iv-action="pause" ' +
+              (isCenter ? '' : 'disabled') +
+              ' aria-label="Pausa" class="w-10 h-10 rounded-none border flex items-center justify-center text-black transition-colors cursor-pointer ' +
+              (interviewState.playback === 'paused' && isCenter ? 'border-2 border-black bg-neutral-200' : 'border-black bg-white hover:bg-neutral-100') +
+              '"><svg class="w-4 h-4 text-black" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="14" y="4" width="4" height="16" rx="1"/><rect x="6" y="4" width="4" height="16" rx="1"/></svg></button>' +
+              '<button type="button" data-iv-action="play" ' +
+              (isCenter ? '' : 'disabled') +
+              ' aria-label="Play" class="w-10 h-10 rounded-none border flex items-center justify-center text-black transition-colors cursor-pointer ' +
+              (interviewState.playback === 'playing' && isCenter ? 'border-2 border-black bg-neutral-200' : 'border-black bg-white hover:bg-neutral-100') +
+              '"><svg class="w-4 h-4 text-black" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg></button>' +
+              '</div></div>';
+          }
+          carousel.innerHTML = html;
+
+          var cards = carousel.querySelectorAll('div[data-iv-slot]');
+          for (var j = 0; j < cards.length; j++) {
+            cards[j].addEventListener('click', function () {
+              if (interviewState.dragDist >= 8) return;
+              var slotVal = Number(this.getAttribute('data-iv-slot'));
+              if (slotVal !== interviewState.step) {
+                interviewState.step = slotVal;
+                interviewState.playback = 'idle';
+                renderInterviewsCarousel();
+              }
+            });
+          }
+
+          var ctrlWraps = carousel.querySelectorAll('div[data-iv-controls]');
+          for (var k = 0; k < ctrlWraps.length; k++) {
+            ctrlWraps[k].addEventListener('pointerdown', function (e) {
+              e.stopPropagation();
+            });
+          }
+
+          var actBtns = carousel.querySelectorAll('button[data-iv-action]');
+          for (var m = 0; m < actBtns.length; m++) {
+            actBtns[m].addEventListener('click', function (e) {
+              e.stopPropagation();
+              var act = this.getAttribute('data-iv-action');
+              if (act === 'restart') {
+                if (interviewState.flashTimer) clearTimeout(interviewState.flashTimer);
+                interviewState.playback = 'playing';
+                interviewState.restartFlash = true;
+                renderInterviewsCarousel();
+                interviewState.flashTimer = setTimeout(function () {
+                  interviewState.restartFlash = false;
+                  renderInterviewsCarousel();
+                }, 200);
+              } else if (act === 'pause') {
+                interviewState.playback = 'paused';
+                renderInterviewsCarousel();
+              } else if (act === 'play') {
+                interviewState.playback = 'playing';
+                renderInterviewsCarousel();
+              }
+            });
+          }
+        }
+
+        (function setupInterviewEvents() {
+          var carousel = document.getElementById('interviews-carousel');
+          carousel.addEventListener('pointerdown', function (e) {
+            interviewState.activePointer = true;
+            interviewState.startX = e.clientX;
+            interviewState.startTime = Date.now();
+            interviewState.dragDist = 0;
+            interviewState.isDragging = true;
+          });
+          carousel.addEventListener('pointermove', function (e) {
+            if (!interviewState.activePointer) return;
+            var dx = e.clientX - interviewState.startX;
+            interviewState.dragDist = Math.max(interviewState.dragDist, Math.abs(dx));
+            if (interviewState.dragDist >= 8) {
+              try {
+                if (!carousel.hasPointerCapture(e.pointerId)) carousel.setPointerCapture(e.pointerId);
+              } catch (_) {}
+              interviewState.dragX = dx;
+              var stride = 272;
+              var cards = carousel.querySelectorAll('div[data-iv-slot]');
+              for (var i = 0; i < cards.length; i++) {
+                var s = Number(cards[i].getAttribute('data-iv-slot'));
+                var rel = s - interviewState.step + dx / stride;
+                var absRel = Math.abs(rel);
+                cards[i].style.transition = 'none';
+                cards[i].style.transform =
+                  'translate3d(' + rel * stride + 'px,0,0) scale(' + Math.max(0.88, 1 - absRel * 0.08) + ')';
+                cards[i].style.opacity = String(Math.max(0.45, 1 - absRel * 0.42));
+              }
+            }
+          });
+          function endIvDrag(e) {
+            if (!interviewState.activePointer) return;
+            interviewState.activePointer = false;
+            var elapsed = Math.max(16, Date.now() - interviewState.startTime);
+            interviewState.isDragging = false;
+            try {
+              if (carousel.hasPointerCapture(e.pointerId)) carousel.releasePointerCapture(e.pointerId);
+            } catch (_) {}
+            var moved = Math.abs(interviewState.dragX);
+            var velocity = moved / elapsed;
+            if (moved >= 48 || (moved >= 18 && velocity >= 0.35)) {
+              interviewState.step += interviewState.dragX < 0 ? 1 : -1;
+              interviewState.playback = 'idle';
+            }
+            interviewState.dragX = 0;
+            renderInterviewsCarousel();
+          }
+          carousel.addEventListener('pointerup', endIvDrag);
+          carousel.addEventListener('pointercancel', endIvDrag);
+
+          document.getElementById('btn-avvia-intervista').addEventListener('click', function () {
+            showToast('Qui potrai registrare una nuova intervista.');
+          });
+        })();
+
+        // ============================================================
+        // TAB 5: PROFILO & TRAGUARDI E STREAK
+        // ============================================================
+        (function setupProfiloEvents() {
+          var photoInput = document.getElementById('profilo-photo-input');
+          document.getElementById('profilo-photo-btn').addEventListener('click', function () {
+            photoInput.click();
+          });
+          photoInput.addEventListener('change', function (e) {
+            var file = e.target.files && e.target.files[0];
+            if (!file) return;
+            var reader = new FileReader();
+            reader.onload = function () {
+              if (typeof reader.result === 'string') {
+                var img = document.getElementById('profilo-photo-img');
+                img.src = reader.result;
+                img.classList.remove('hidden');
+                document.getElementById('profilo-photo-placeholder').classList.add('hidden');
+              }
+            };
+            reader.readAsDataURL(file);
+            e.target.value = '';
+          });
+
+          document.getElementById('profilo-btn-dati').addEventListener('click', function () {
+            showToast('Qui potrai consultare e modificare i tuoi dati personali.');
+          });
+          document.getElementById('profilo-btn-interattivita').addEventListener('click', function () {
+            nav.push('profilo_traguardi');
+          });
+          document.getElementById('profilo-btn-backup').addEventListener('click', function () {
+            showToast('Qui potrai gestire ed eseguire il backup.');
+          });
+        })();
+
+        var WEEK_LETTERS = ['L', 'M', 'M', 'G', 'V', 'S', 'D'];
+        var ACHIEVEMENTS = [
+          { title: '7 giorni', description: 'Streak settimanale' },
+          { title: '30 giorni', description: 'Campione della costanza' },
+          { title: '5 giorni', description: 'Boost di energie' },
+          { title: '50 giorni', description: 'Sfida della vetta' },
+          { title: '100 attività', description: 'Obbiettivo epico' },
+          { title: '200 attività', description: 'Leggenda del progresso' },
+        ];
+        var streakState = { offset: 0, dragX: 0, isDragging: false, startX: null, activePointer: false };
+
+        function renderStreakStrip() {
+          var strip = document.getElementById('streak-days-strip');
+          var colWidth = 42;
+          var G_INDEX = 3;
+          var html = '';
+          for (var i = 0; i < 13; i++) {
+            var slot = streakState.offset - 6 + i;
+            var letterIdx = (((G_INDEX + slot) % 7) + 7) % 7;
+            var letter = WEEK_LETTERS[letterIdx];
+            var isCur = slot === 0;
+            var rel = slot - streakState.offset + streakState.dragX / colWidth;
+            var x = rel * colWidth;
+
+            var flameSvg = isCur
+              ? '<svg viewBox="0 0 24 24" class="w-7 h-7 shrink-0" aria-hidden="true">' +
+                '<path d="M12 2.2C12 2.2 18 7.6 18 13.4C18 17.6 15.3 21 12 21C8.7 21 6 17.6 6 13.4C6 10.6 7.4 8.2 9.1 6.5C9.1 6.5 9.3 8.9 10.9 9.7C10.5 7.1 12 2.2 12 2.2Z" fill="#FFFFFF" stroke="#000000" stroke-width="1.5" stroke-linejoin="round"/>' +
+                '<path d="M12 11.4C12 11.4 14.5 13.8 14.5 15.7C14.5 17.15 13.38 18.3 12 18.3C10.62 18.3 9.5 17.15 9.5 15.7C9.5 13.8 12 11.4 12 11.4Z" fill="#000000"/>' +
+                '</svg>'
+              : '<svg viewBox="0 0 24 24" class="w-[18px] h-[18px] shrink-0" aria-hidden="true">' +
+                '<path d="M12 2.5C12 2.5 17.5 7.7 17.5 13.3C17.5 17.3 15 20.6 12 20.6C9 20.6 6.5 17.3 6.5 13.3C6.5 10.6 7.8 8.3 9.3 6.7C9.3 6.7 9.5 9 11 9.7C10.6 7.2 12 2.5 12 2.5Z" fill="#FFFFFF" stroke="#000000" stroke-width="1.6" stroke-linejoin="round"/>' +
+                '</svg>';
+
+            html +=
+              '<div data-streak-slot="' +
+              slot +
+              '" style="width:' +
+              colWidth +
+              'px;left:50%;transform:translate3d(calc(-50% + ' +
+              x +
+              'px),0,0);transition:' +
+              (streakState.isDragging ? 'none' : 'transform 240ms cubic-bezier(0.22,1,0.36,1)') +
+              ';" class="absolute top-0 h-full flex items-center justify-center">' +
+              '<div class="flex flex-col items-center justify-center ' +
+              (isCur ? 'w-[40px] h-[72px] rounded-xl bg-neutral-200 px-1 py-1.5 gap-1' : 'w-[38px] h-[64px] px-1 py-1.5 gap-1.5') +
+              '">' +
+              '<span class="leading-none text-black ' +
+              (isCur ? 'text-sm font-semibold' : 'text-xs font-normal') +
+              '">' +
+              letter +
+              '</span>' +
+              flameSvg +
+              '</div></div>';
+          }
+          strip.innerHTML = html;
+        }
+
+        function renderTraguardiScreen() {
+          renderStreakStrip();
+          var grid = document.getElementById('traguardi-grid');
+          var calSvg =
+            '<svg viewBox="0 0 32 32" class="w-11 h-11 text-black" fill="none" aria-hidden="true">' +
+            '<rect x="4" y="6" width="24" height="22" rx="3" stroke="#000000" stroke-width="1.6"/>' +
+            '<line x1="4" y1="12" x2="28" y2="12" stroke="#000000" stroke-width="1.6"/>' +
+            '<line x1="10" y1="3.5" x2="10" y2="8" stroke="#000000" stroke-width="1.6" stroke-linecap="round"/>' +
+            '<line x1="22" y1="3.5" x2="22" y2="8" stroke="#000000" stroke-width="1.6" stroke-linecap="round"/>' +
+            '<polyline points="9,18 11,20 14.5,16" stroke="#000000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>' +
+            '<polyline points="17.5,18 19.5,20 23,16" stroke="#000000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>' +
+            '<polyline points="13.2,23.5 15.2,25.5 18.8,21.5" stroke="#000000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>' +
+            '</svg>';
+          var html = '';
+          for (var i = 0; i < ACHIEVEMENTS.length; i++) {
+            var item = ACHIEVEMENTS[i];
+            html +=
+              '<div class="w-full h-[154px] rounded-[20px] border border-black bg-white px-3 pt-4 pb-3.5 flex flex-col items-center justify-between text-center">' +
+              '<div class="flex-1 flex items-center justify-center">' +
+              calSvg +
+              '</div><div class="flex flex-col items-center shrink-0">' +
+              '<span class="text-sm font-bold text-black leading-snug">' +
+              escapeHtml(item.title) +
+              '</span><span class="text-[11px] font-normal text-neutral-600 leading-tight mt-0.5">' +
+              escapeHtml(item.description) +
+              '</span></div></div>';
+          }
+          grid.innerHTML = html;
+        }
+
+        (function setupStreakEvents() {
+          var strip = document.getElementById('streak-days-strip');
+          var colWidth = 42;
+          strip.addEventListener('pointerdown', function (e) {
+            streakState.activePointer = true;
+            streakState.startX = e.clientX;
+            streakState.isDragging = true;
+          });
+          strip.addEventListener('pointermove', function (e) {
+            if (!streakState.activePointer) return;
+            var dx = e.clientX - streakState.startX;
+            if (Math.abs(dx) >= 6) {
+              try {
+                if (!strip.hasPointerCapture(e.pointerId)) strip.setPointerCapture(e.pointerId);
+              } catch (_) {}
+              streakState.dragX = dx;
+              var items = strip.querySelectorAll('div[data-streak-slot]');
+              for (var i = 0; i < items.length; i++) {
+                var s = Number(items[i].getAttribute('data-streak-slot'));
+                var x = (s - streakState.offset + dx / colWidth) * colWidth;
+                items[i].style.transition = 'none';
+                items[i].style.transform = 'translate3d(calc(-50% + ' + x + 'px),0,0)';
+              }
+            }
+          });
+          function endStreakDrag(e) {
+            if (!streakState.activePointer) return;
+            streakState.activePointer = false;
+            streakState.isDragging = false;
+            try {
+              if (strip.hasPointerCapture(e.pointerId)) strip.releasePointerCapture(e.pointerId);
+            } catch (_) {}
+            if (Math.abs(streakState.dragX) >= 24) {
+              var steps = Math.round(-streakState.dragX / colWidth) || (streakState.dragX < 0 ? 1 : -1);
+              streakState.offset = Math.max(-7, Math.min(7, streakState.offset + steps));
+            }
+            streakState.dragX = 0;
+            renderStreakStrip();
+          }
+          strip.addEventListener('pointerup', endStreakDrag);
+          strip.addEventListener('pointercancel', endStreakDrag);
+        })();
+
+        // Boot Application
+        renderApp();
+      })();
+    </script>
+  </body>
+</html>

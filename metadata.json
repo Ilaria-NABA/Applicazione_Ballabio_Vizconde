@@ -1,0 +1,6 @@
+{
+  "name": "Archivio Familiare Wireframe",
+  "description": "Applicazione mobile in formato wireframe bianco e nero ottimizzata per iPhone 11 con cinque sezioni principali e flussi di navigazione multi-livello.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
